@@ -877,31 +877,17 @@ const ContactBand = ({ compact = false }: { compact?: boolean }) => {
   const [kind, setKind] = useState('');
   const [note, setNote] = useState('');
   const [error, setError] = useState('');
-  const [sending, setSending] = useState(false);
-  const [sent, setSent] = useState(false);
+  const [draftReady, setDraftReady] = useState(false);
 
-  const handleSubmit = async () => {
+  const handleSubmit = () => {
     const trimmedEmail = email.trim();
-    const trimmedKind = kind.trim();
     const trimmedNote = note.trim();
     if (!trimmedEmail && !trimmedNote) {
       setError('Enter an email address or a short note so we can reply.');
       return;
     }
     setError('');
-    setSending(true);
-    try {
-      await fetch('/api/v1/contact', {
-        method: 'POST',
-        headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ email: trimmedEmail, kind: trimmedKind, note: trimmedNote })
-      });
-    } catch {
-      // Static preview or offline fallback still shows the confirmation and mailto link.
-    } finally {
-      setSending(false);
-      setSent(true);
-    }
+    setDraftReady(true);
   };
 
   const mailtoHref = `mailto:kennethmwandingi@gmail.com?subject=${encodeURIComponent(
@@ -921,13 +907,13 @@ const ContactBand = ({ compact = false }: { compact?: boolean }) => {
         <p className="max-w-xl">For collaboration, institutional pilots, or early access conversations, reach out directly.</p>
       }
     >
-      {sent && (
-        <PixelNotice status="active" title="Inquiry recorded" onDismiss={() => setSent(false)}>
-          Thank you. Your note for the {BRAND} team in Windhoek has been recorded, or you can{' '}
+      {draftReady && (
+        <PixelNotice status="active" title="Email draft ready" onDismiss={() => setDraftReady(false)}>
+          Your note has not been sent.{' '}
           <a href={mailtoHref} className="underline" style={{ color: 'inherit' }}>
-            send it directly by email
+            Open the email draft
           </a>
-          .
+          {' '}and send it from your email app.
         </PixelNotice>
       )}
       {!compact && (
@@ -966,10 +952,9 @@ const ContactBand = ({ compact = false }: { compact?: boolean }) => {
       <PixelButton
         variant="primary"
         className="w-fit"
-        disabled={sending}
         onClick={handleSubmit}
       >
-        {sending ? 'Sending…' : `Contact ${BRAND}`}<IconArrowRight size={12} />
+        Prepare email<IconArrowRight size={12} />
       </PixelButton>
     </PixelContactPanel>
   );

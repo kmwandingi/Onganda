@@ -71,6 +71,22 @@ test('the public home supports keyboard and mobile navigation', async ({ page })
   expect(errors).toEqual([]);
 });
 
+test('contact never claims delivery without a working delivery service', async ({ page }) => {
+  await page.route('**/api/v1/contact', async route => {
+    await route.fulfill({ status: 503, contentType: 'application/json', body: '{"detail":"unavailable"}' });
+  });
+  await page.goto('/full');
+  await page.getByLabel('Email').fill('partner@example.na');
+  await page.getByLabel('Short note').fill('Please contact me about a pilot.');
+  await page.getByRole('button', { name: 'Prepare email' }).click();
+
+  await expect(page.getByText('Inquiry recorded')).toHaveCount(0);
+  await expect(page.getByRole('link', { name: 'Open the email draft' })).toHaveAttribute(
+    'href',
+    /^mailto:kennethmwandingi@gmail\.com\?/
+  );
+});
+
 // The faces ship with the package. They loaded from a remote @import that
 // CSS drops unless it comes first, then from url()s a bundler may not rewrite;
 // both times every heading fell back to Arial and nothing failed.
