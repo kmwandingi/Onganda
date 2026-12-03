@@ -758,6 +758,7 @@ export const PixelTabs = <T extends string>({
   isDark: isDarkProp,
   label = 'Sections',
   scrollable = false,
+  fill = false,
   className = '',
   ...rest
 }: {
@@ -771,6 +772,9 @@ export const PixelTabs = <T extends string>({
    *  it was a descendant selector reaching into this component's internals,
    *  which is the hack the system exists to prevent. */
   scrollable?: boolean;
+  /** the tabs share the row's width with 8px side padding, so a narrow panel
+   *  fits four tabs before it has to scroll. */
+  fill?: boolean;
   className?: string;
 } & Omit<React.HTMLAttributes<HTMLDivElement>, 'onChange'>) => {
   const isDark = useIsDark(isDarkProp);
@@ -815,7 +819,8 @@ export const PixelTabs = <T extends string>({
             onClick={() => onChange(tab.value)}
             style={{
               ['--onganda-focus' as string]: c.focusRing,
-              padding: d.tabPadding,
+              padding: fill ? `${d.tabPadding.split(' ')[0]} 8px` : d.tabPadding,
+              flexGrow: fill ? 1 : undefined,
               borderRadius: 0,
               fontSize: TYPE.label.size,
               fontWeight: TYPE.label.weight,
@@ -1074,6 +1079,7 @@ export const PixelPanel = ({
   const peer = useContext(PeerContext);
   const quiet = emphasis === 'quiet';
   const hue = accent ?? (quiet ? undefined : peer?.accent) ?? c.accentInk;
+  const edge = selected ? hue : c.line;
   const tag = tagProp ?? (quiet ? undefined : peer?.ordinal);
   const depth = depthProp ?? (peer?.lift && !quiet ? 'lift' : 'flat');
   // The foot rule is opt-in. It used to follow the spine by default, which
@@ -1117,12 +1123,15 @@ export const PixelPanel = ({
         background: tone === 'tint' && /^#[0-9a-f]{6}$/i.test(hue)
           ? `linear-gradient(${hue}14, ${hue}14), ${c.surface}`
           : c.surface,
-        border: `1px solid ${selected ? hue : c.line}`,
+        // Longhands, not `border` plus `borderLeft`: when a theme switch changed
+        // the shorthand, React rewrote it and the spine was lost.
+        borderStyle: 'solid',
+        borderWidth: spine ? '1px 1px 1px 3px' : '1px',
+        borderColor: spine ? `${edge} ${edge} ${edge} ${hue}` : edge,
         // The selected edge is a 1px outline inside the border: the card does
         // not shift when chosen, and a raised card keeps its plate shadow.
         outline: selected ? `1px solid ${hue}` : undefined,
-        outlineOffset: selected ? -2 : undefined,
-        ...(spine ? { borderLeft: `3px solid ${hue}` } : {})
+        outlineOffset: selected ? -2 : undefined
       }}
     >
       {/* onganda-allow: texture-as-state — the caller's `texture` prop, not a UI state */}
