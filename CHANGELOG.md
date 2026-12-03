@@ -5,6 +5,17 @@ Format follows [Keep a Changelog](https://keepachangelog.com); versions follow s
 
 ## [Unreleased]
 
+### Added — `PixelTabs` `fill`
+
+- **`fill`**: the tabs share the row's width with 8px side padding. Four tabs
+  now fit a 380px side bar before the row scrolls.
+
+### Fixed — `PixelPanel` spine after a theme switch
+
+- The panel set `border` and then `borderLeft`. When a theme switch changed the
+  border colour, React rewrote the shorthand and the 3px spine was lost. The
+  panel now sets border longhands.
+
 ### Added — `PixelPanel` heading level and full-height content
 
 - **`level`**: `PixelPanel` titles stay `h2` by default; `level={3}` renders an

@@ -857,6 +857,10 @@ breathes without a gradient shimmer. Carries `role="status"`.
 The ghost recipe at a smaller scale, filling with `controlOn` and its edge when
 active. Proper `role="tablist"` and `aria-selected`.
 
+`scrollable` keeps one row that scrolls sideways. `fill` makes the tabs share
+the row's width with 8px side padding, so a narrow panel such as a VS Code side
+bar fits four tabs before it has to scroll. Use both together there.
+
 ### PixelProgress
 
 ```tsx
