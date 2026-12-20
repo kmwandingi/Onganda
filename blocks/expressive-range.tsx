@@ -13,7 +13,7 @@ export function SameContentThreePagesThatDoNotLookAlikeSection() {
         headline="Same content. Three pages that do not look alike."
         accent={accentFor(2)}
       />
-      <PixelSubhead spaced>A · Even grid — flat cards, corner marks, the site default</PixelSubhead>
+      <PixelSubhead spaced>A · Even grid — flat cards, a top rule, the site default</PixelSubhead>
       <PixelPeers>
         <PixelPanel
           icon={<IconOkaanda size={ICON_SIZE.hero} />}

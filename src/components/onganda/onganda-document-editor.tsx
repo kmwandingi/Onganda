@@ -7,7 +7,7 @@ import React, { useState, useCallback, useRef, useEffect, useMemo } from 'react'
 import { FONT } from './onganda-type';
 import { motion, AnimatePresence } from 'framer-motion';
 import { COLOR, EDITOR_SURFACE, PALETTE, PRINCIPLES, SWATCHES, statusFor, onColor, inkOn, contrast, STATS, TERMINAL_BLOCKS, TIMELINE_PHASES, SYSTEMS, HEATMAP_CELLS, HEATMAP_LABELS_X, HEATMAP_LABELS_Y, FLOW_NODES, paperAlpha, inkAlpha } from './onganda-tokens';
-import { OngandaLogoMark, PixelDot, DitherBar, PixelTag, WeaveOverlay, useDark, IconOkaanda, IconOshini, IconOmbiga, IconEtiti, IconOshitoo, FlowNodeIcon } from './onganda-primitives';
+import { OngandaLogoMark, PixelDot, PixelTag, WeaveOverlay, useDark, IconOkaanda, IconOshini, IconOmbiga, IconEtiti, IconOshitoo, FlowNodeIcon } from './onganda-primitives';
 import { ChartGallery } from './onganda-charts';
 import { AiAuthoringPanel, regenerateDocBlock } from './onganda-ai-authoring';
 import { DocBlockType, DocBlock, InsertPaletteItem, AiAuthoringResult } from './onganda-block-types';
@@ -2776,7 +2776,7 @@ function DocBlockView({
     if (block.type === 'divider') {
       return <div style={{
         padding: '8px 0'
-      }}><DitherBar color={COLOR.ochreOrange} segments={48} height={3} opacity={0.42} /></div>;
+      }}><div aria-hidden="true" data-onganda-rule="" style={{ height: 1, background: COLOR.ochreOrange, opacity: 0.42 }} /></div>;
     }
     if (block.type === 'signature') {
       return <SignatureBlock block={block} isDark={isDark} isConfiguring={isConfiguring} onEditChange={onEdit} onStartEdit={onStartEdit} />;

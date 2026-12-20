@@ -6,7 +6,7 @@
 
 import React from 'react';
 import { COLOR } from './onganda-colors';
-import { OngandaLogoMark, PixelDot, DitherBar } from './onganda-primitives';
+import { OngandaLogoMark, PixelDot } from './onganda-primitives';
 import type { DocBlock } from './onganda-block-types';
 import { paperAlpha, inkAlpha } from './onganda-roles';
 import { followPalette } from './onganda-colors';
@@ -37,7 +37,7 @@ export const DocBlockDisplay = ({
 
   if (block.type === 'divider') {
     return <div style={{ padding: '8px 0' }}>
-      <DitherBar color={COLOR.ochreOrange} segments={48} height={3} opacity={0.42} />
+      <div aria-hidden="true" data-onganda-rule="" style={{ height: 1, background: COLOR.ochreOrange, opacity: 0.42 }} />
     </div>;
   }
 

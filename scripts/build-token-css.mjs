@@ -37,7 +37,7 @@ const entry = path.join(tmp, 'entry.mjs');
 const outfile = path.join(tmp, 'tokens.mjs');
 
 writeFileSync(entry, `
-export { roles, ACCENT_CYCLE, ACCENT_CYCLE_DARK, statusFor, SYSTEM_COLOR } from ${JSON.stringify(path.join(src, 'onganda-roles.ts'))};
+export { roles, ACCENT_CYCLE, ACCENT_CYCLE_DARK, statusFor, SYSTEM_COLOR, DYE, STONE } from ${JSON.stringify(path.join(src, 'onganda-roles.ts'))};
 export { TYPE, SPACE_SCALE, TEXTURE, RULE, GEOMETRY, FONT } from ${JSON.stringify(path.join(src, 'onganda-type.ts'))};
 export { MOTION_TOKENS } from ${JSON.stringify(path.join(src, 'onganda-motion.ts'))};
 `);
@@ -91,6 +91,12 @@ ${status(false)}
   /* ── Accents for PEER CARDS in a list, in the site's order ──── */
   /* Not for tags, metadata or chrome — see DESIGN_GUIDELINES.md.   */
 ${t.ACCENT_CYCLE.map((c, i) => `  --onganda-accent-${i + 1}: ${c};`).join('\n')}
+
+  /* ── Dye: secondary identity, tags and tints (never actions) ── */
+${t.DYE.map((c, i) => `  --onganda-dye-${i}: ${c};`).join('\n')}
+
+  /* ── Stone: nine warm greys for structure, lightest first ───── */
+${t.STONE.map((c, i) => `  --onganda-stone-${i}: ${c};`).join('\n')}
 
   /* ── Type: the closed scale ─────────────────────────────────── */
 ${typeBlock}

@@ -167,7 +167,7 @@ export function TheCompoundsNotJustTheAtomsSection() {
               </PixelPanel>
             </DensityProvider>
             <p className="mt-4 text-xs leading-relaxed" style={{ color: c.textMuted }}>
-              The panel brings its own eyebrow, weave and corner marks, so a compact surface carries the language without the product re-deriving it.
+              The panel brings its own eyebrow, weave and top rule, so a compact surface carries the language without the product re-deriving it.
             </p>
             <PixelSubhead spaced>Panel · page density — the public site’s card</PixelSubhead>
             <PixelPanel
@@ -229,25 +229,25 @@ export function TheCompoundsNotJustTheAtomsSection() {
               accent={accentFor(0)}
               eyebrow="accentFor(0)"
               title="Adapt models"
-              note="One hue per peer, spent on the corner marks."
+              note="One hue per peer, spent on the top rule."
             />
             <PixelPanel
               accent={accentFor(1)}
               eyebrow="accentFor(1)"
               title="Run workflows"
-              note="One hue per peer, spent on the corner marks."
+              note="One hue per peer, spent on the top rule."
             />
             <PixelPanel
               accent={accentFor(2)}
               eyebrow="accentFor(2)"
               title="Hold systems"
-              note="One hue per peer, spent on the corner marks."
+              note="One hue per peer, spent on the top rule."
             />
             <PixelPanel
               accent={accentFor(3)}
               eyebrow="accentFor(3)"
               title="Shape interfaces"
-              note="One hue per peer, spent on the corner marks."
+              note="One hue per peer, spent on the top rule."
             />
           </div>
         </div>

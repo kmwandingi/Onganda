@@ -284,6 +284,43 @@ export const PALETTES = {
       critical: ['Signal red', 'Critical mark'], primaryInk: ['Sorghum', 'Accent ink'],
       deep: ['Deep sorghum', 'Hover and settled'], ink: ['Night ink', 'Ink'], rare: ['Dusk blue', 'Rare accent']
     }
+  },
+  // Indigo, dusk violet and lilac on millet clay and paper, with ochre for
+  // actions only. Named for Africa Investment Intelligence. No green.
+  investment: {
+    label: 'Investment',
+    description: 'Indigo, dusk violet, lilac and ochre on millet clay and paper, for regulatory and investment intelligence.',
+    rules: 'No green. Indigo leads the hero and close, dusk violet and lilac support cards and marks, and ochre is only for buttons.',
+    canvas: '#E8E1CF',
+    surface: '#FBF8F1',
+    ink: '#1E1A17',
+    paper: '#FBF8F1',
+    primary: '#D9791F',
+    primaryInk: '#2E3352',
+    secondary: '#F3E8C3',
+    deep: '#2E3352',
+    deepLight: '#9E9AC6',
+    rare: '#5E5A8C',
+    critical: '#C84A1B',
+    danger: '#8F3E21',
+    darkCanvas: '#0E101A',
+    darkSurface: '#151828',
+    darkInverse: '#20243B',
+    peers: ['#5E5A8C', '#2E3352', '#7D5C76', '#8F3E21', '#6A4B2E'],
+    peersDark: ['#CFB3C8', '#BDB9D8', '#D9791F', '#E8E1CF', '#9E9AC6'],
+    chart: ['#2E3352', '#5E5A8C', '#9E9AC6', '#CFB3C8', '#D9791F', '#8F3E21'],
+    dye: ['#DCD9EA', '#D3D6E4', '#E9D8E2', '#CFB3C8', '#5E5A8C', '#2E3352'],
+    stone: ['#FBF8F1', '#EFEAE0', '#E0D9CC', '#C9C1B3', '#ADA496', '#7A7267', '#544E46', '#332E29', '#1E1A17'],
+    editor: {
+      paperWhite: '#FFFFFF', paperWarm: '#FBF8F1', dustCream: '#F3E8C3', dustHover: '#ECE0B6', dustPanel: '#E8E1CF',
+      dustPanelDeep: '#E0D9CC', dustWell: '#D8D1C2', dustHeader: '#D6CEBE', canvasWellDark: '#0F111D', emberBrown: '#1C2036'
+    },
+    swatches: {
+      canvas: ['Millet clay', 'Base background'], surface: ['Paper', 'Cards and inputs'],
+      secondary: ['Dust', 'Alternate section and widget ground'], primary: ['Ochre', 'Buttons only'],
+      critical: ['Fired red', 'Critical mark'], primaryInk: ['Indigo', 'Hero, close and accent ink'],
+      deep: ['Indigo', 'Lead and settled'], ink: ['Char', 'Text and hard shadows'], rare: ['Dusk violet', 'Support accent']
+    }
   }
 } as const satisfies Record<string, Palette>;
 

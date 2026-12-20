@@ -159,7 +159,7 @@ const COMPOUND_STEPS = [
 ];
 
 const OMBIGA_TERMINAL: TerminalBlock = followPalette(() => ({
-  title: 'Ombiga — Agent Container',
+  title: 'Ombiga: Agent container',
   tag: '03',
   tagHex: COLOR.mahanguGold,
   lines: [
@@ -327,7 +327,7 @@ const PublicHero = ({
         ))}
       </h1>
     </div>
-    {/* Full-bleed system ticker — the legend for the five systems below */}
+    {/* Full-bleed system ticker: the legend for the five systems below */}
     <PixelTicker className="relative z-10 mt-6 md:mt-8" />
     <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center px-6 pb-16 text-center md:px-12">
       <p className="mt-8 max-w-2xl text-base leading-relaxed md:text-lg" style={{ color: TONE.muted }}>{body}</p>
@@ -362,7 +362,7 @@ const PublicHero = ({
 
 const SystemsGrid = ({ detailed = false }: { detailed?: boolean }) => (
   <section id="systems" className="mx-auto max-w-7xl px-6 pb-24 md:px-12">
-    <SectionHeader label="Systems" headline="Five systems. One compound." accent={COLOR.mahanguGold} />
+    <SectionHeader label="Systems" headline="Five systems from data to delivery." accent={COLOR.mahanguGold} />
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {SYSTEMS.map((sys, index) => (
         <motion.article
@@ -609,7 +609,7 @@ const TerminalBand = () => {
   const blocks = [...TERMINAL_BLOCKS.slice(0, 2), OMBIGA_TERMINAL];
   return (
     <section id="studio" className="mx-auto max-w-7xl px-6 pb-24 md:px-12">
-      <SectionHeader label="Studio" headline="Built like a lab. Run like a startup." accent={COLOR.barkRust} />
+      <SectionHeader label="Studio" headline="Built in Windhoek for real public and business work." accent={COLOR.barkRust} />
       <div className="grid gap-4 lg:grid-cols-3">
         {blocks.map(block => <TerminalCard key={block.title} block={block} />)}
       </div>
@@ -904,7 +904,7 @@ const ContactBand = ({ compact = false }: { compact?: boolean }) => {
       accent={COLOR.ochreOrange}
       icon={<IconMail size={24} color={COLOR.ochreOrange} />}
       aside={
-        <p className="max-w-xl">For collaboration, institutional pilots, or early access conversations, reach out directly.</p>
+        <p className="max-w-xl">For collaboration, institutional pilots, or early access conversations, contact us directly.</p>
       }
     >
       {draftReady && (
@@ -992,15 +992,10 @@ const FullPage = () => (
     <SignalBand expanded />
     <CompoundArchitectureBand />
     <FocusAndPilotsBand />
-    <div hidden aria-hidden="true" data-hidden-sections="">
-      <SystemsGrid detailed />
-      <TerminalBand />
-      <SectorIdeasBand />
-      <RoadmapBand />
-      <PeopleAndPrinciplesBand />
-    </div>
     <ContactBand />
-    <OngandaFooter />
+    <div style={{ paddingBottom: 100 }}>
+      <OngandaFooter />
+    </div>
   </>
 );
 

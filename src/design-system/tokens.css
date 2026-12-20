@@ -85,6 +85,25 @@
   --onganda-accent-4: #6A4B2E;
   --onganda-accent-5: #6F4A6E;
 
+  /* ── Dye: secondary identity, tags and tints (never actions) ── */
+  --onganda-dye-0: #CFB3C8;
+  --onganda-dye-1: #B57FA0;
+  --onganda-dye-2: #9E3F62;
+  --onganda-dye-3: #6F4A6E;
+  --onganda-dye-4: #66568A;
+  --onganda-dye-5: #7A2E3F;
+
+  /* ── Stone: nine warm greys for structure, lightest first ───── */
+  --onganda-stone-0: #F1EDE4;
+  --onganda-stone-1: #E0D9CC;
+  --onganda-stone-2: #C9C0B0;
+  --onganda-stone-3: #ADA493;
+  --onganda-stone-4: #8F8676;
+  --onganda-stone-5: #6B6357;
+  --onganda-stone-6: #4C463E;
+  --onganda-stone-7: #332E28;
+  --onganda-stone-8: #1F1B17;
+
   /* ── Type: the closed scale ─────────────────────────────────── */
   --onganda-type-tag-size: 9px;
   --onganda-type-tag-weight: 700;

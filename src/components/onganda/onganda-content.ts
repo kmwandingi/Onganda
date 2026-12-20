@@ -257,7 +257,7 @@ export const TIMELINE_PHASES: TimelinePhase[] = followPalette(() => ([{
 }]));
 
 export const TERMINAL_BLOCKS: TerminalBlock[] = followPalette(() => ([{
-  title: 'Oshini — Fine-Tune Pipeline',
+  title: 'Oshini: Fine-tune pipeline',
   tag: '02',
   tagHex: COLOR.barkRust,
   lines: [{
@@ -331,7 +331,7 @@ export const TERMINAL_BLOCKS: TerminalBlock[] = followPalette(() => ([{
     text: 'job.run()'
   }]
 }, {
-  title: 'Okaanda — Model Query',
+  title: 'Okaanda: Model query',
   tag: '01',
   tagHex: COLOR.ochreOrange,
   lines: [{

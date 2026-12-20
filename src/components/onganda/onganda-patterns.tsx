@@ -15,7 +15,7 @@ import React, { Children, isValidElement, useContext, useEffect, useRef, useStat
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { roles, statusFor, StatusName, accentFor, inkAlpha } from './onganda-tokens';
-import { PixelButton, PixelDot, PixelIconTile, PixelTag, DitherBar, WeaveOverlay, PixelTopRule, Px, ICON_SIZE, useDensity, useIsDark, PeerContext, type MotionConflicting } from './onganda-primitives';
+import { PixelButton, PixelDot, PixelIconTile, PixelTag, WeaveOverlay, PixelTopRule, Px, ICON_SIZE, useDensity, useIsDark, PeerContext, type MotionConflicting } from './onganda-primitives';
 import { MOTION, useMotionOK } from './onganda-motion';
 import { IconUpload } from './onganda-icons';
 import { TYPE, SPACE_SCALE, TEXTURE, RULE, DISPLAY } from './onganda-type';
@@ -1223,12 +1223,11 @@ export const PixelPanel = ({
         {children}
       </div>
       {showRule && (
-        <DitherBar
-          color={hue}
-          segments={RULE.edge.segments}
-          height={RULE.edge.height}
-          opacity={RULE.edge.opacity}
+        <div
+          aria-hidden="true"
+          data-onganda-rule="edge"
           className="absolute bottom-0 left-0 right-0"
+          style={{ height: 1, background: hue, opacity: RULE.edge.opacity }}
         />
       )}
       {footer && (

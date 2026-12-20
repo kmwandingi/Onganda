@@ -356,7 +356,7 @@ export const contrast = (a: string, b: string): number => {
 
 /** The accessible foreground for text sitting on `hex`. */
 export const onColor = (hex: string): string =>
-  luminance(hex) > 0.18 ? P.ink : P.surface;
+  contrast(P.ink, hex) >= contrast(P.surface, hex) ? P.ink : P.surface;
 
 /** A brand hue used as TEXT, made safe for the surface it sits on.
  *
@@ -565,7 +565,9 @@ export const paletteCss = (): string => {
     ...(dark ? ACCENT_CYCLE_DARK : ACCENT_CYCLE).map((c, i) => `  --onganda-accent-${i + 1}: ${c};`)
   ].join('\n');
   const pigments = Object.entries(COLOR).map(([k, v]) => `  --onganda-${kebab(k)}: ${v};`).join('\n');
-  return `:root {\n${pigments}\n${block(ROLE_LIGHT, false)}\n}\n\n` +
+  const dyes = DYE.map((c, i) => `  --onganda-dye-${i}: ${c};`).join('\n');
+  const stones = STONE.map((c, i) => `  --onganda-stone-${i}: ${c};`).join('\n');
+  return `:root {\n${pigments}\n${dyes}\n${stones}\n${block(ROLE_LIGHT, false)}\n}\n\n` +
     `:root[data-onganda-theme="dark"],\n[data-theme="dark"],\n.dark {\n${block(ROLE_DARK, true)}\n}\n`;
 };
 

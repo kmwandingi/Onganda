@@ -7,7 +7,7 @@ import React, { useState, useRef, useCallback, useEffect, useMemo } from 'react'
 import { motion, AnimatePresence } from 'framer-motion';
 import { COLOR, EDITOR_SURFACE, statusFor, onColor, SYSTEMS, FLOW_NODES, TIMELINE_PHASES, TERMINAL_BLOCKS, HEATMAP_CELLS, HEATMAP_LABELS_X, HEATMAP_LABELS_Y, SECTOR_APPS, SLIDE_MARKET_DATA, SLIDE_BAR_DATA, SLIDE_RADAR_DATA, inkAlpha, paperAlpha } from './onganda-tokens';
 import { TEXTURE, FONT } from './onganda-type';
-import { OngandaLogoMark, PixelDot, DitherBar, PixelTag, WeaveOverlay, IconOkaanda, IconOshini, IconOmbiga, IconEtiti, IconOshitoo, useDark, FlowNodeIcon } from './onganda-primitives';
+import { OngandaLogoMark, PixelDot, PixelTag, WeaveOverlay, IconOkaanda, IconOshini, IconOmbiga, IconEtiti, IconOshitoo, useDark, FlowNodeIcon } from './onganda-primitives';
 import { AiAuthoringPanel, AiAuthoringResult, AiSlideBlock } from './onganda-ai-authoring';
 import { SLIDE_COMPONENT_PALETTE, SLIDE_PALETTE_CATEGORIES } from './onganda-block-palette';
 import type { ComponentPaletteItem, SlideEntry, DroppedBlock } from './onganda-block-types';
@@ -2481,7 +2481,7 @@ function renderDroppedBlock(block: DroppedBlock, isDark: boolean, onUpdateBlock:
   if (block.type === 'badge-oshini') return <PixelTag hex={COLOR.barkRust} label="OSHINI" />;
   if (block.type === 'divider-dither') return <div style={{
     width: 200
-  }}><DitherBar color={COLOR.ochreOrange} segments={24} height={4} opacity={0.55} /></div>;
+  }}><div aria-hidden="true" data-onganda-rule="" style={{ height: 1, background: COLOR.ochreOrange, opacity: 0.55 }} /></div>;
   if (block.type === 'divider-dot') return <div style={{
     display: 'flex',
     gap: 4
@@ -2741,7 +2741,7 @@ function ComponentPreview({
     display: 'flex',
     alignItems: 'center',
     width: '100%'
-  }}><DitherBar color={COLOR.ochreOrange} segments={16} height={4} opacity={0.55} /></div>;
+  }}><div aria-hidden="true" data-onganda-rule="" style={{ width: '100%', height: 1, background: COLOR.ochreOrange, opacity: 0.55 }} /></div>;
   if (item.id === 'divider-dot') return <div style={{
     height: 40,
     display: 'flex',

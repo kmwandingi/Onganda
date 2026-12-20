@@ -96,15 +96,11 @@ test.describe('the design system reproduces the public site', () => {
     const recipes = await page.evaluate(() => {
       return [...document.querySelectorAll('[data-onganda-panel]')].map(card => {
         const cs = getComputedStyle(card);
-        const corners = [...card.children].filter(d => {
-          const s = getComputedStyle(d);
-          const r = d.getBoundingClientRect();
-          return s.position === 'absolute' && r.width > 0 && r.width <= 12 && r.height <= 12;
-        }).length;
+        const topRules = [...card.children].filter(d => d.hasAttribute('data-onganda-top-rule')).length;
         return {
           declared: card.getAttribute('data-onganda-panel'),
           spine: parseFloat(cs.borderLeftWidth) >= 3,
-          corners,
+          topRules,
         };
       });
     });
@@ -114,12 +110,12 @@ test.describe('the design system reproduces the public site', () => {
     expect(recipes.some(r => r.declared === 'spine')).toBe(true);
 
     for (const r of recipes) {
-      expect(r.spine && r.corners > 0).toBe(false);
+      expect(r.spine && r.topRules > 0).toBe(false);
       // And each recipe must carry the marks it claims to.
       if (r.declared === 'spine') expect(r.spine).toBe(true);
-      if (r.declared === 'corners') expect(r.corners).toBe(4);
+      if (r.declared === 'corners') expect(r.topRules).toBe(1);
       // Quiet is working chrome: no marks at all, or it is not quiet.
-      if (r.declared === 'quiet') expect(r.corners).toBe(0);
+      if (r.declared === 'quiet') expect(r.topRules).toBe(0);
     }
   });
 
@@ -138,15 +134,15 @@ test.describe('the design system reproduces the public site', () => {
       const ls = getComputedStyle(label);
       const headline = node.querySelector('h2')!;
       const ps = getComputedStyle(headline);
-      // PixelDot renders a <span>, not a <div>.
-      const dot = node.querySelector('span[aria-hidden]');
+      const tabLabel = node.querySelector('[data-onganda-tab-label]');
+      const hairline = tabLabel?.querySelector('span[aria-hidden]');
       return {
         labelSize: parseFloat(ls.fontSize),
         labelWeight: ls.fontWeight,
         labelCase: ls.textTransform,
         headlineSize: parseFloat(ps.fontSize),
         headlineWeight: ps.fontWeight,
-        hasDot: !!dot && dot.getBoundingClientRect().width <= 10,
+        hasTabLabel: !!tabLabel && !!hairline && hairline.getBoundingClientRect().height >= 1,
       };
     });
 
@@ -155,7 +151,7 @@ test.describe('the design system reproduces the public site', () => {
     expect(header.labelCase).toBe('uppercase');
     expect(header.headlineSize).toBe(30);
     expect(header.headlineWeight).toBe('500');
-    expect(header.hasDot).toBe(true);
+    expect(header.hasTabLabel).toBe(true);
   });
 
   test('the system card is the site card', async ({ page }) => {

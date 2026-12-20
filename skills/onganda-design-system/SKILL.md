@@ -14,11 +14,11 @@ reading the rest of this guide; the rest explains why they work.
 
 1. **Stay on the Onganda palette.** It is the default and needs no code. Only
    when the product asks for another palette (`coast`, `etosha`, `olupale`,
-   `oshipale`, or its own colours) choose it in one file, `src/onganda-palette.ts`:
+   `oshipale`, `investment`, or its own colours) choose it in one file, `src/onganda-palette.ts`:
 
    ```ts
    import { selectPalette } from '@onganda/design-system/palettes';
-   selectPalette('coast'); // or 'etosha', 'olupale', 'oshipale', or your own definePalette({...})
+   selectPalette('coast'); // or 'etosha', 'olupale', 'oshipale', 'investment', or your own definePalette({...})
    ```
 
    Import it on the first line of `main.tsx`, so it runs before the first
@@ -331,6 +331,9 @@ Use `onganda` unless the product's brief asks for another palette or its own col
 | `etosha` | Salt pan, acacia and sun: sand, grass green, yellow, blue | Education, learning, public services | Green is the primary action, so it never also means success: success is a check glyph on the settled tone. Yellow is a fill, never text. |
 | `olupale` | Indigo ink and brass on paper | Evidence review in financial integrity work | No green. No-result and low-risk states are never green, because no result is not clearance. Every state carries text, an icon and a shape as well as colour. |
 | `oshipale` | Sorghum and husk rose on swept stone, with dusk slate | Document checks in financial integrity work | No green. No state reads as all clear: a passed check is a check glyph on the settled tone with its words. Husk rose is the action fill and never a state; chaff is a fill and never text. |
+| `investment` | Indigo, dusk violet, lilac and ochre on millet clay and paper | Regulatory and investment intelligence | No green. Indigo leads the hero and close, dusk violet and lilac support cards and marks, and ochre is only for buttons. |
+
+**Directions and voice (`DIRECTIONS.md`):** read `DIRECTIONS.md` before building a page. Hold pages to four content sections before the close, stop bulleted lists at three items, keep data on marketing pages high level (no internal counts or commentary), give full helpful answers in chat panels with no dead space, and show one real artefact in front of a quiet context layer in the hero.
 
 **Follow the rule of the palette you are in.** Rules that name a pigment —
 "the primary is ochre", "no green and no blue" — describe Onganda. Under another

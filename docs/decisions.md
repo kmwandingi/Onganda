@@ -1,5 +1,35 @@
 # Onganda: findings and decisions
 
+## 2026-12-20
+
+### Wave 0 foundation gaps closed before consumer rollout
+
+- **Found:** `DIRECTIONS.md` was absent from `package.json` `"files"`,
+  `tokens.css` and `palettes/*.css` omitted `--onganda-dye-0..5` and
+  `--onganda-stone-0..8`, `PALETTES.investment` did not exist yet, internal
+  `<DitherBar />` calls remained in four library modules, and
+  `OngandaPublicSite` (`page="full"`) kept hidden legacy sections and two em
+  dashes in public copy.
+- **Did:** Added `DIRECTIONS.md` to `"files"`, emitted dye and stone CSS
+  variables from `scripts/build-token-css.mjs` and `paletteCss()`, added
+  `PALETTES.investment` with verbatim rules in `DESIGN_SYSTEM.md` and
+  `SKILL.md` (passing 840 contrast checks across 6 palettes), replaced internal
+  `<DitherBar />` renders with solid hairlines, removed hidden dead DOM from
+  `FullPage`, added 100px bottom clearance for embedded launchers, removed em
+  dashes in `index.html`, `onganda-public-sites.tsx`, and terminal titles in
+  `onganda-content.ts`, fixed `onColor()` to choose the higher WCAG contrast
+  foreground and gave `SectionHeader` tab labels an accessible bordered fallback
+  when `!canHostText(hue)`, updated `tests/browser/fidelity.spec.ts` for
+  `PixelTopRule` and tab labels, regenerated `blocks/`, Playwright baselines,
+  `reference/*.png`, and token and agent docs.
+- **Note:** `npm run test-pages` stops on three pre-existing unpaired reference
+  names (`document-viewer`, `nav-switcher`, `stepline`) with no matching test
+  page in `scripts/capture-test-pages.mjs`; left outside this Wave 0 pass.
+- **Why:** Every consumer repository installs `@onganda/design-system` from
+  `main`; finishing the foundation once prevents repeated local workarounds.
+- **Next:** Roll out consumers starting with `onganda-suite` (Wave 1) and
+  `ai-coach/first_rung` (Wave 2).
+
 ## 2026-11-04
 
 ### Architecture documents created during portfolio inventory

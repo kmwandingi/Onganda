@@ -8,7 +8,7 @@ import React, { createContext, useContext, useState, useCallback, useMemo, useEf
 import { motion, MotionConfig } from 'framer-motion';
 import { AUTOMATED, MOTION, installReveal } from './onganda-motion';
 import { TYPE, TEXTURE, FONT } from './onganda-type';
-import { WEAVE, COLOR, roles, onColor, contrast, inkOn, STATUS, ColorRoles, DENSITY, DensityName, Density, SystemEntry, FlowNodeEntry, StatEntry, SwatchEntry, TerminalBlock, TerminalLine, SectorApp, PrincipleEntry, GuideAnnotation, PixelRule, FooterLink, GUIDE_PALETTE_SWATCHES, FOOTER_DITHER_SWATCHES, FOOTER_LINKS, paperAlpha } from './onganda-tokens';
+import { WEAVE, COLOR, roles, onColor, canHostText, contrast, inkOn, STATUS, ColorRoles, DENSITY, DensityName, Density, SystemEntry, FlowNodeEntry, StatEntry, SwatchEntry, TerminalBlock, TerminalLine, SectorApp, PrincipleEntry, GuideAnnotation, PixelRule, FooterLink, GUIDE_PALETTE_SWATCHES, FOOTER_DITHER_SWATCHES, FOOTER_LINKS, paperAlpha } from './onganda-tokens';
 import { followPalette } from './onganda-colors';
 
 // ─── Dark Mode Context ────────────────────────────────────────────────────────
@@ -344,23 +344,30 @@ export const SectionHeader = ({
   return (
     <div data-onganda-enter="" {...rest} className={`border-b pb-6 mb-12 ${className}`} style={{ borderColor: c.line, ...rest.style }}>
       {/* The tab label: a filled block of caps sitting on a hairline in the
-          section's hue. It replaced the square-dot eyebrow. The block's text
-          takes onColor(), so every accent keeps its label at 4.5:1. The label
-          is not a heading: the headline below is the section's one heading. */}
+          section's hue. It replaced the square-dot eyebrow. When the hue
+          cannot host text at 4.5:1 (mid-tones in alternate palettes or dark
+          mode), it falls back to a bordered surface tab matching PixelTag. */}
       <div data-onganda-tab-label="" className="mb-3 flex items-center" style={{ minWidth: 0 }}>
-        <p className="uppercase" style={{
-          flex: 'none',
-          background: hue,
-          color: onColor(hue),
-          fontSize: TYPE.eyebrow.size,
-          fontWeight: TYPE.eyebrow.weight,
-          letterSpacing: TYPE.eyebrow.tracking,
-          lineHeight: 1,
-          padding: '0.6em 0.95em',
-          margin: 0
-        }}>
-          {label}
-        </p>
+        {(() => {
+          const validHex = /^#[0-9a-fA-F]{6}$/.test(hue);
+          const filled = validHex && canHostText(hue);
+          return (
+            <p className="uppercase" style={{
+              flex: 'none',
+              background: filled ? hue : c.surface,
+              color: filled ? onColor(hue) : c.text,
+              border: filled ? undefined : `1px solid ${validHex ? hue : c.lineStrong}`,
+              fontSize: TYPE.eyebrow.size,
+              fontWeight: TYPE.eyebrow.weight,
+              letterSpacing: TYPE.eyebrow.tracking,
+              lineHeight: 1,
+              padding: '0.6em 0.95em',
+              margin: 0
+            }}>
+              {label}
+            </p>
+          );
+        })()}
         <span aria-hidden="true" style={{ flex: 1, height: 1, background: hue }} />
       </div>
       <div className="flex flex-wrap items-end justify-between gap-4">

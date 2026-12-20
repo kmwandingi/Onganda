@@ -5,6 +5,18 @@ Format follows [Keep a Changelog](https://keepachangelog.com); versions follow s
 
 ## [Unreleased]
 
+### Added — `investment` palette, CSS dye/stone vars, and `DIRECTIONS.md` packing
+
+- **`PALETTES.investment`**: indigo, dusk violet, lilac and ochre on millet clay
+  and paper, for regulatory and investment intelligence. Verified at 840 WCAG AA
+  measurements across 6 palettes.
+- **`--onganda-dye-0..5` and `--onganda-stone-0..8`** are now emitted in
+  `src/design-system/tokens.css` and every generated `palettes/*.css` file.
+- **`DIRECTIONS.md`** is now listed in `package.json` `"files"` so consumers
+  installing from GitHub receive it.
+- Replaced internal `<DitherBar />` renders with solid hairline rules and
+  removed hidden legacy sections from `OngandaPublicSite` (`page="full"`).
+
 ### Added — dye and stone
 
 - **`DYE`**: six secondary hues per palette for identity, tags, page tints,

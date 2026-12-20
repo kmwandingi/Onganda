@@ -1,6 +1,6 @@
 {
   "name": "@onganda/design-system",
-  "version": "2.0.0+c41eae9",
+  "version": "2.0.0+f18b003",
   "type": "module",
   "description": "Onganda pixel editorial design system — tokens, primitives, icons, charts, sections, editors, and AI authoring tools for the Namibia AI Systems Lab.",
   "keywords": [
@@ -96,6 +96,7 @@
     "src/test-pages",
     "DESIGN_SYSTEM.md",
     "DESIGN_GUIDELINES.md",
+    "DIRECTIONS.md",
     "FOR_DESIGNERS.md",
     "AGENTS.md",
     "CHANGELOG.md",

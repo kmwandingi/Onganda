@@ -1,7 +1,7 @@
 // The "Naming hierarchy. One root. Five branches." section of /showcase
 // Generated from the live showcase. Event handlers and state are stubbed:
 // wire them to your own data. Requires @onganda/design-system/style.css.
-import { AnnotationPanel, CodeSnippetBlock, FlowNodeCard, FlowNodeIcon, PixelArrowDown, PixelCornerMarks, PixelTag, SectionHeader, WeaveOverlay, accentFor, roles, useDark } from '@onganda/design-system';
+import { AnnotationPanel, CodeSnippetBlock, FlowNodeCard, FlowNodeIcon, PixelArrowDown, PixelTag, PixelTopRule, SectionHeader, WeaveOverlay, accentFor, roles, useDark } from '@onganda/design-system';
 
 export function NamingHierarchyOneRootFiveBranchesSection() {
   const { isDark } = useDark();
@@ -36,7 +36,7 @@ export function NamingHierarchyOneRootFiveBranchesSection() {
               style={{ borderColor: c.actionBg }}
             >
               <WeaveOverlay isDark opacity={0.055} />
-              <PixelCornerMarks hex={accentFor(0)} size={10} />
+              <PixelTopRule hex={accentFor(0)} />
               <div className="relative flex items-center gap-4">
                 <FlowNodeIcon id="root" hex={accentFor(0)} />
                 <div>
