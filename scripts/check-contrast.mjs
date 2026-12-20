@@ -162,6 +162,13 @@ for (const [paletteName, P] of Object.entries(PALETTES)) {
   runMode(`${tag}light`, LIGHT, COLOR);
   runMode(`${tag}dark`, DARK, COLOR);
   checkEditorSurfaces(P.editor, LIGHT, DARK, tag);
+  // Each dye fill carries its onColor() label (ink or surface) at 4.5:1.
+  for (const hex of P.dye) {
+    const label = lum(rgb(hex)) > 0.18 ? P.ink : P.surface;
+    const r = ratio(rgb(label), rgb(hex));
+    rows.push([`${tag}dye`, `label on ${hex}`, r.toFixed(2), AA, r >= AA ? 'ok' : 'FAIL']);
+    if (r < AA) failures.push(`${tag}dye: the label on ${hex} is ${r.toFixed(2)}:1, needs ${AA}:1`);
+  }
 }
 
 if (process.argv.includes('--table')) {

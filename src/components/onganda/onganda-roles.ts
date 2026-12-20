@@ -384,6 +384,13 @@ export const canHostText = (hex: string): boolean => contrast(onColor(hex), hex)
 // Copies, refilled on a palette change; the palette's own arrays stay as shipped.
 export const CHART_SERIES: readonly string[] = [...P.chart];
 
+// ─── Dye and smoke ────────────────────────────────────────────────────────────
+// Secondary colour for identity, tags, page tints and illustration, so pages
+// can differ without new actions. Label a dye fill with onColor(hex). Never an
+// action, a status or a chart series. Smoke is nine neutral greys, lightest first.
+export const DYE: readonly string[] = [...P.dye];
+export const SMOKE: readonly string[] = [...P.smoke];
+
 // ─── Machine-readable policy ──────────────────────────────────────────────────
 // What each palette token is allowed to do. Read this before reaching for a
 // token that is not already behind a role. Mirrors the table in DESIGN_SYSTEM.md
@@ -590,6 +597,8 @@ onPaletteChange(() => {
   Object.assign(SYSTEM_COLOR, systemColorOf());
   Object.assign(STATUS, statusOf());
   refill(CHART_SERIES as string[], [...P.chart]);
+  refill(DYE as string[], [...P.dye]);
+  refill(SMOKE as string[], [...P.smoke]);
   refill(ACCENT_CYCLE as string[], [...P.peers]);
   refill(ACCENT_CYCLE_DARK as string[], [...P.peersDark]);
   applyToPage();

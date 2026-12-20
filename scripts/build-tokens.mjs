@@ -166,7 +166,7 @@ const tokens = {
     'selectPalette() builds them from another. Each slot has one job — see Palette in onganda-palettes.ts.',
     Object.fromEntries(Object.entries(PALETTES).map(([name, pal]) => [name, Object.fromEntries([
       ...Object.entries(pal).filter(([, v]) => typeof v === 'string' && v.startsWith('#')).map(([slot, v]) => [slot, color(v, undefined)]),
-      ...['peers', 'peersDark', 'chart'].flatMap(list => pal[list].map((v, i) => [`${list}-${i + 1}`, color(v, undefined)])),
+      ...['peers', 'peersDark', 'chart', 'dye', 'smoke'].flatMap(list => pal[list].map((v, i) => [`${list}-${i + 1}`, color(v, undefined)])),
       ...Object.entries(pal.editor).map(([tone, v]) => [`editor-${tone}`, color(v, undefined)])
     ])]))
   ),
@@ -201,6 +201,17 @@ const tokens = {
     'Fixed series order. Take colours from the front; never reorder or substitute, so series index 2 ' +
     'reads the same in every chart across a product.',
     Object.fromEntries(CHART_SERIES.map((v, i) => [`series-${i + 1}`, color(v)]))
+  ),
+
+  dye: g(
+    'Six secondary hues for identity, tags, page tints and illustration. Label a fill with onColor(). ' +
+    'Never an action, a status or a chart series.',
+    Object.fromEntries(P.dye.map((v, i) => [`dye-${i + 1}`, color(v)]))
+  ),
+
+  smoke: g(
+    'Nine neutral greys, lightest first, to quiet a page without the brand\'s warmth.',
+    Object.fromEntries(P.smoke.map((v, i) => [`smoke-${i + 1}`, color(v)]))
   ),
 
   typography: {

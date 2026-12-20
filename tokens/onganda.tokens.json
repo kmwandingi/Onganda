@@ -192,6 +192,66 @@
         "$type": "color",
         "$value": "#C84A1B"
       },
+      "dye-1": {
+        "$type": "color",
+        "$value": "#CFB3C8"
+      },
+      "dye-2": {
+        "$type": "color",
+        "$value": "#B57FA0"
+      },
+      "dye-3": {
+        "$type": "color",
+        "$value": "#9E3F62"
+      },
+      "dye-4": {
+        "$type": "color",
+        "$value": "#6F4A6E"
+      },
+      "dye-5": {
+        "$type": "color",
+        "$value": "#66568A"
+      },
+      "dye-6": {
+        "$type": "color",
+        "$value": "#7A2E3F"
+      },
+      "smoke-1": {
+        "$type": "color",
+        "$value": "#F2F0ED"
+      },
+      "smoke-2": {
+        "$type": "color",
+        "$value": "#DEDAD5"
+      },
+      "smoke-3": {
+        "$type": "color",
+        "$value": "#C3BEB8"
+      },
+      "smoke-4": {
+        "$type": "color",
+        "$value": "#A39E98"
+      },
+      "smoke-5": {
+        "$type": "color",
+        "$value": "#8C8781"
+      },
+      "smoke-6": {
+        "$type": "color",
+        "$value": "#5F5B57"
+      },
+      "smoke-7": {
+        "$type": "color",
+        "$value": "#45423F"
+      },
+      "smoke-8": {
+        "$type": "color",
+        "$value": "#2C2A28"
+      },
+      "smoke-9": {
+        "$type": "color",
+        "$value": "#1B1A19"
+      },
       "editor-paperWhite": {
         "$type": "color",
         "$value": "#FFFFFF"
@@ -357,6 +417,66 @@
       "chart-6": {
         "$type": "color",
         "$value": "#56B4E9"
+      },
+      "dye-1": {
+        "$type": "color",
+        "$value": "#e5c3ec"
+      },
+      "dye-2": {
+        "$type": "color",
+        "$value": "#d19dff"
+      },
+      "dye-3": {
+        "$type": "color",
+        "$value": "#ab4aba"
+      },
+      "dye-4": {
+        "$type": "color",
+        "$value": "#8e4ec6"
+      },
+      "dye-5": {
+        "$type": "color",
+        "$value": "#cb1d63"
+      },
+      "dye-6": {
+        "$type": "color",
+        "$value": "#5b5bd6"
+      },
+      "smoke-1": {
+        "$type": "color",
+        "$value": "#fcfcfd"
+      },
+      "smoke-2": {
+        "$type": "color",
+        "$value": "#f0f0f3"
+      },
+      "smoke-3": {
+        "$type": "color",
+        "$value": "#e0e1e6"
+      },
+      "smoke-4": {
+        "$type": "color",
+        "$value": "#cdced6"
+      },
+      "smoke-5": {
+        "$type": "color",
+        "$value": "#b9bbc6"
+      },
+      "smoke-6": {
+        "$type": "color",
+        "$value": "#8b8d98"
+      },
+      "smoke-7": {
+        "$type": "color",
+        "$value": "#60646c"
+      },
+      "smoke-8": {
+        "$type": "color",
+        "$value": "#2e3135"
+      },
+      "smoke-9": {
+        "$type": "color",
+        "$value": "#1c2024"
       },
       "editor-paperWhite": {
         "$type": "color",
@@ -524,6 +644,66 @@
         "$type": "color",
         "$value": "#56B4E9"
       },
+      "dye-1": {
+        "$type": "color",
+        "$value": "#f3c5d8"
+      },
+      "dye-2": {
+        "$type": "color",
+        "$value": "#e796a8"
+      },
+      "dye-3": {
+        "$type": "color",
+        "$value": "#ab4aba"
+      },
+      "dye-4": {
+        "$type": "color",
+        "$value": "#6e56cf"
+      },
+      "dye-5": {
+        "$type": "color",
+        "$value": "#c2298a"
+      },
+      "dye-6": {
+        "$type": "color",
+        "$value": "#a35829"
+      },
+      "smoke-1": {
+        "$type": "color",
+        "$value": "#fdfdfc"
+      },
+      "smoke-2": {
+        "$type": "color",
+        "$value": "#f1f0ef"
+      },
+      "smoke-3": {
+        "$type": "color",
+        "$value": "#e2e1de"
+      },
+      "smoke-4": {
+        "$type": "color",
+        "$value": "#cfceca"
+      },
+      "smoke-5": {
+        "$type": "color",
+        "$value": "#bcbbb5"
+      },
+      "smoke-6": {
+        "$type": "color",
+        "$value": "#8d8d86"
+      },
+      "smoke-7": {
+        "$type": "color",
+        "$value": "#63635e"
+      },
+      "smoke-8": {
+        "$type": "color",
+        "$value": "#3b3a37"
+      },
+      "smoke-9": {
+        "$type": "color",
+        "$value": "#21201c"
+      },
       "editor-paperWhite": {
         "$type": "color",
         "$value": "#ffffff"
@@ -690,6 +870,66 @@
         "$type": "color",
         "$value": "#C23B22"
       },
+      "dye-1": {
+        "$type": "color",
+        "$value": "#E3C6DA"
+      },
+      "dye-2": {
+        "$type": "color",
+        "$value": "#C48BB8"
+      },
+      "dye-3": {
+        "$type": "color",
+        "$value": "#9E3F62"
+      },
+      "dye-4": {
+        "$type": "color",
+        "$value": "#7A3E6B"
+      },
+      "dye-5": {
+        "$type": "color",
+        "$value": "#5B4A8A"
+      },
+      "dye-6": {
+        "$type": "color",
+        "$value": "#8A4B2D"
+      },
+      "smoke-1": {
+        "$type": "color",
+        "$value": "#F6F5F2"
+      },
+      "smoke-2": {
+        "$type": "color",
+        "$value": "#E6E4E0"
+      },
+      "smoke-3": {
+        "$type": "color",
+        "$value": "#CFCDC8"
+      },
+      "smoke-4": {
+        "$type": "color",
+        "$value": "#B3B1AD"
+      },
+      "smoke-5": {
+        "$type": "color",
+        "$value": "#96948F"
+      },
+      "smoke-6": {
+        "$type": "color",
+        "$value": "#6B6A68"
+      },
+      "smoke-7": {
+        "$type": "color",
+        "$value": "#4A4A4F"
+      },
+      "smoke-8": {
+        "$type": "color",
+        "$value": "#2C2D3A"
+      },
+      "smoke-9": {
+        "$type": "color",
+        "$value": "#191B2A"
+      },
       "editor-paperWhite": {
         "$type": "color",
         "$value": "#FFFFFF"
@@ -855,6 +1095,66 @@
       "chart-6": {
         "$type": "color",
         "$value": "#C8372D"
+      },
+      "dye-1": {
+        "$type": "color",
+        "$value": "#E6CFE0"
+      },
+      "dye-2": {
+        "$type": "color",
+        "$value": "#D79AB6"
+      },
+      "dye-3": {
+        "$type": "color",
+        "$value": "#9C4766"
+      },
+      "dye-4": {
+        "$type": "color",
+        "$value": "#7A4A8C"
+      },
+      "dye-5": {
+        "$type": "color",
+        "$value": "#5F6B7A"
+      },
+      "dye-6": {
+        "$type": "color",
+        "$value": "#8E4A36"
+      },
+      "smoke-1": {
+        "$type": "color",
+        "$value": "#F7F6F3"
+      },
+      "smoke-2": {
+        "$type": "color",
+        "$value": "#E8E6E2"
+      },
+      "smoke-3": {
+        "$type": "color",
+        "$value": "#D2D0CB"
+      },
+      "smoke-4": {
+        "$type": "color",
+        "$value": "#B6B4B0"
+      },
+      "smoke-5": {
+        "$type": "color",
+        "$value": "#9A9894"
+      },
+      "smoke-6": {
+        "$type": "color",
+        "$value": "#6E6C6A"
+      },
+      "smoke-7": {
+        "$type": "color",
+        "$value": "#4C4A50"
+      },
+      "smoke-8": {
+        "$type": "color",
+        "$value": "#2D2A33"
+      },
+      "smoke-9": {
+        "$type": "color",
+        "$value": "#1B1820"
       },
       "editor-paperWhite": {
         "$type": "color",
@@ -1556,6 +1856,72 @@
     "series-6": {
       "$type": "color",
       "$value": "#C84A1B"
+    }
+  },
+  "dye": {
+    "$description": "Six secondary hues for identity, tags, page tints and illustration. Label a fill with onColor(). Never an action, a status or a chart series.",
+    "dye-1": {
+      "$type": "color",
+      "$value": "#CFB3C8"
+    },
+    "dye-2": {
+      "$type": "color",
+      "$value": "#B57FA0"
+    },
+    "dye-3": {
+      "$type": "color",
+      "$value": "#9E3F62"
+    },
+    "dye-4": {
+      "$type": "color",
+      "$value": "#6F4A6E"
+    },
+    "dye-5": {
+      "$type": "color",
+      "$value": "#66568A"
+    },
+    "dye-6": {
+      "$type": "color",
+      "$value": "#7A2E3F"
+    }
+  },
+  "smoke": {
+    "$description": "Nine neutral greys, lightest first, to quiet a page without the brand's warmth.",
+    "smoke-1": {
+      "$type": "color",
+      "$value": "#F2F0ED"
+    },
+    "smoke-2": {
+      "$type": "color",
+      "$value": "#DEDAD5"
+    },
+    "smoke-3": {
+      "$type": "color",
+      "$value": "#C3BEB8"
+    },
+    "smoke-4": {
+      "$type": "color",
+      "$value": "#A39E98"
+    },
+    "smoke-5": {
+      "$type": "color",
+      "$value": "#8C8781"
+    },
+    "smoke-6": {
+      "$type": "color",
+      "$value": "#5F5B57"
+    },
+    "smoke-7": {
+      "$type": "color",
+      "$value": "#45423F"
+    },
+    "smoke-8": {
+      "$type": "color",
+      "$value": "#2C2A28"
+    },
+    "smoke-9": {
+      "$type": "color",
+      "$value": "#1B1A19"
     }
   },
   "typography": {

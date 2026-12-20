@@ -5,6 +5,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com); versions follow s
 
 ## [Unreleased]
 
+### Added — dye and smoke
+
+- **`DYE`**: six secondary hues per palette for identity, tags, page tints and
+  illustration, so pages can differ without new actions. In Onganda: lilac
+  dust, heather, marula rose, dye plum, dusk violet and wine. Label a fill
+  with `onColor()`; `check:contrast` holds every label to 4.5:1. Never an
+  action, a status or a chart series.
+- **`SMOKE`**: nine neutral greys per palette, lightest first.
+- Both are palette slots (`dye`, `smoke`) and appear in the token export.
+
 ### Added — `PixelTabs` `fill`
 
 - **`fill`**: the tabs share the row's width with 8px side padding. Four tabs

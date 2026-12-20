@@ -6,7 +6,7 @@
 
 import React, { Suspense, lazy, useState } from 'react';
 import { motion } from 'framer-motion';
-import { COLOR, WEAVE, SYSTEMS, SWATCHES, PRINCIPLES, PALETTE, PALETTES, activePalette, type PaletteName } from './onganda-tokens';
+import { COLOR, WEAVE, SYSTEMS, SWATCHES, DYE, SMOKE, PRINCIPLES, PALETTE, PALETTES, activePalette, type PaletteName } from './onganda-tokens';
 import { PixelTabs } from './onganda-patterns';
 import { PixelLabCard } from './onganda-site';
 import { DarkContext, SectionHeader, WeaveOverlay, SystemCard, StatCard, SwatchChip, PrincipleRow, PixelButton, OngandaFooter } from './onganda-primitives';
@@ -109,6 +109,14 @@ export const NamibiaAISystemsHub = () => {
               }} />} />
           <div className="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-2">
             {SWATCHES.map(sw => <SwatchChip key={sw.name} swatch={sw} />)}
+          </div>
+          <h3 className="mt-12 mb-4 text-[11px] font-bold uppercase tracking-[0.18em] text-(--onganda-text-muted)">Dye · identity, tags and tints, never an action</h3>
+          <div className="grid grid-cols-3 sm:grid-cols-6 gap-2">
+            {DYE.map((hex, i) => <SwatchChip key={hex} swatch={{ name: `Dye ${i + 1}`, hex, desc: hex, light: false }} />)}
+          </div>
+          <h3 className="mt-10 mb-4 text-[11px] font-bold uppercase tracking-[0.18em] text-(--onganda-text-muted)">Smoke · nine greys</h3>
+          <div className="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-2">
+            {SMOKE.map((hex, i) => <SwatchChip key={hex} swatch={{ name: `Smoke ${i + 1}`, hex, desc: hex, light: i < 4 }} />)}
           </div>
         </section>
 
