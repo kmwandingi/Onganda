@@ -166,6 +166,12 @@ points stay, said plainly: "Deals often slow down on exchange controls,
 licensing or finding a buyer at exit." Avoid slogans, fragments for effect, and
 the tone of a technical document.
 
+The hero shows the product doing its job. Put one real artefact in front, such as
+a change record with its removed and added lines, and a quiet context layer behind
+it, such as the board of markets it belongs to, with the item that just changed
+highlighted and tagged "New". The artefact may overlap the layer on purpose. Keep
+it to one artefact and label sample text as a sample.
+
 ## Voice
 
 Write like the person who did the work. Short pages, plain words, facts a
