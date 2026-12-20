@@ -348,6 +348,7 @@ Use `onganda` unless the product's brief asks for another palette or its own col
 | `etosha` | Salt pan, acacia and sun: sand, grass green, yellow, blue | Education, learning, public services | Green is the primary action, so it never also means success: success is a check glyph on the settled tone. Yellow is a fill, never text. |
 | `olupale` | Indigo ink and brass on paper | Evidence review in financial integrity work | No green. No-result and low-risk states are never green, because no result is not clearance. Every state carries text, an icon and a shape as well as colour. |
 | `oshipale` | Sorghum and husk rose on swept stone, with dusk slate | Document checks in financial integrity work | No green. No state reads as all clear: a passed check is a check glyph on the settled tone with its words. Husk rose is the action fill and never a state; chaff is a fill and never text. |
+| `investment` | Indigo ink on millet clay with dusk violet and lilac | Evidence products that cite their sources | Ochre is the only action. Indigo leads hero and close, dusk violet supports, lilac marks the newest record. The washes are structure, never actions or status. |
 
 **Follow the rule of the palette you are in.** Rules that name a pigment —
 "the primary is ochre", "no green and no blue" — describe Onganda. Under another

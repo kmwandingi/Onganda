@@ -284,6 +284,45 @@ export const PALETTES = {
       critical: ['Signal red', 'Critical mark'], primaryInk: ['Sorghum', 'Accent ink'],
       deep: ['Deep sorghum', 'Hover and settled'], ink: ['Night ink', 'Ink'], rare: ['Dusk blue', 'Rare accent']
     }
+  },
+  // Indigo ink on millet clay, with dusk violet and lilac. A sector
+  // intelligence desk: quiet papers, a dark hero, and heat that gathers
+  // around capitals. Built with the Africa Investment Intelligence product.
+  // Ochre stays the one action; the indigo family never carries a button.
+  investment: {
+    label: 'Investment',
+    description: 'Indigo ink on millet clay with dusk violet and lilac, for evidence products that cite their sources.',
+    rules: 'Ochre is the only action. Indigo leads hero and close, dusk violet supports, lilac marks the newest record. The washes are structure, never actions or status.',
+    canvas: '#E8E1CF',
+    surface: '#F3E8C3',
+    ink: '#1E1A17',
+    paper: '#E8E1CF',
+    primary: '#D9791F',
+    primaryInk: '#2E3352',
+    secondary: '#DCD9EA',
+    deep: '#2E3352',
+    deepLight: '#5E5A8C',
+    rare: '#45436F',
+    critical: '#C84A1B',
+    danger: '#8F3E21',
+    darkCanvas: '#13152A',
+    darkSurface: '#1C1F36',
+    darkInverse: '#272B48',
+    peers: ['#2E3352', '#5E5A8C', '#CFB3C8', '#D9791F', '#45436F'],
+    peersDark: ['#CFB3C8', '#9E9AC6', '#D9791F', '#DCD9EA', '#BDB9D8'],
+    chart: ['#2E3352', '#5E5A8C', '#9E9AC6', '#D9791F', '#CFB3C8', '#C84A1B'],
+    dye: ['#CFB3C8', '#DCD9EA', '#D3D6E4', '#E9D8E2', '#5E5A8C', '#2E3352'],
+    stone: ['#FBF8F1', '#E0D9CC', '#C9C0B0', '#ADA493', '#8F8676', '#6B6357', '#4C463E', '#332E28', '#1F1B17'],
+    editor: {
+      paperWhite: '#FFFFFF', paperWarm: '#FBF8F1', dustCream: '#F3E8C3', dustHover: '#EDE0C4', dustPanel: '#E8E1CF',
+      dustPanelDeep: '#E0D9CC', dustWell: '#DCD9EA', dustHeader: '#D3D6E4', canvasWellDark: '#0E0F1E', emberBrown: '#1C1F36'
+    },
+    swatches: {
+      canvas: ['Millet clay', 'Base background'], surface: ['Dust', 'Lifted surface'],
+      secondary: ['Dusk wash', 'Secondary highlight'], primary: ['Ochre', 'The one action'],
+      critical: ['Fired red', 'Critical mark'], primaryInk: ['Indigo', 'Accent ink'],
+      deep: ['Indigo', 'Hover and settled'], ink: ['Char', 'Ink'], rare: ['Dusk violet deep', 'Rare accent']
+    }
   }
 } as const satisfies Record<string, Palette>;
 

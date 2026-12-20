@@ -1196,6 +1196,232 @@
         "$type": "color",
         "$value": "#221E27"
       }
+    },
+    "investment": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#E8E1CF"
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "#F3E8C3"
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#1E1A17"
+      },
+      "paper": {
+        "$type": "color",
+        "$value": "#E8E1CF"
+      },
+      "primary": {
+        "$type": "color",
+        "$value": "#D9791F"
+      },
+      "primaryInk": {
+        "$type": "color",
+        "$value": "#2E3352"
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#DCD9EA"
+      },
+      "deep": {
+        "$type": "color",
+        "$value": "#2E3352"
+      },
+      "deepLight": {
+        "$type": "color",
+        "$value": "#5E5A8C"
+      },
+      "rare": {
+        "$type": "color",
+        "$value": "#45436F"
+      },
+      "critical": {
+        "$type": "color",
+        "$value": "#C84A1B"
+      },
+      "danger": {
+        "$type": "color",
+        "$value": "#8F3E21"
+      },
+      "darkCanvas": {
+        "$type": "color",
+        "$value": "#13152A"
+      },
+      "darkSurface": {
+        "$type": "color",
+        "$value": "#1C1F36"
+      },
+      "darkInverse": {
+        "$type": "color",
+        "$value": "#272B48"
+      },
+      "peers-1": {
+        "$type": "color",
+        "$value": "#2E3352"
+      },
+      "peers-2": {
+        "$type": "color",
+        "$value": "#5E5A8C"
+      },
+      "peers-3": {
+        "$type": "color",
+        "$value": "#CFB3C8"
+      },
+      "peers-4": {
+        "$type": "color",
+        "$value": "#D9791F"
+      },
+      "peers-5": {
+        "$type": "color",
+        "$value": "#45436F"
+      },
+      "peersDark-1": {
+        "$type": "color",
+        "$value": "#CFB3C8"
+      },
+      "peersDark-2": {
+        "$type": "color",
+        "$value": "#9E9AC6"
+      },
+      "peersDark-3": {
+        "$type": "color",
+        "$value": "#D9791F"
+      },
+      "peersDark-4": {
+        "$type": "color",
+        "$value": "#DCD9EA"
+      },
+      "peersDark-5": {
+        "$type": "color",
+        "$value": "#BDB9D8"
+      },
+      "chart-1": {
+        "$type": "color",
+        "$value": "#2E3352"
+      },
+      "chart-2": {
+        "$type": "color",
+        "$value": "#5E5A8C"
+      },
+      "chart-3": {
+        "$type": "color",
+        "$value": "#9E9AC6"
+      },
+      "chart-4": {
+        "$type": "color",
+        "$value": "#D9791F"
+      },
+      "chart-5": {
+        "$type": "color",
+        "$value": "#CFB3C8"
+      },
+      "chart-6": {
+        "$type": "color",
+        "$value": "#C84A1B"
+      },
+      "dye-1": {
+        "$type": "color",
+        "$value": "#CFB3C8"
+      },
+      "dye-2": {
+        "$type": "color",
+        "$value": "#DCD9EA"
+      },
+      "dye-3": {
+        "$type": "color",
+        "$value": "#D3D6E4"
+      },
+      "dye-4": {
+        "$type": "color",
+        "$value": "#E9D8E2"
+      },
+      "dye-5": {
+        "$type": "color",
+        "$value": "#5E5A8C"
+      },
+      "dye-6": {
+        "$type": "color",
+        "$value": "#2E3352"
+      },
+      "stone-1": {
+        "$type": "color",
+        "$value": "#FBF8F1"
+      },
+      "stone-2": {
+        "$type": "color",
+        "$value": "#E0D9CC"
+      },
+      "stone-3": {
+        "$type": "color",
+        "$value": "#C9C0B0"
+      },
+      "stone-4": {
+        "$type": "color",
+        "$value": "#ADA493"
+      },
+      "stone-5": {
+        "$type": "color",
+        "$value": "#8F8676"
+      },
+      "stone-6": {
+        "$type": "color",
+        "$value": "#6B6357"
+      },
+      "stone-7": {
+        "$type": "color",
+        "$value": "#4C463E"
+      },
+      "stone-8": {
+        "$type": "color",
+        "$value": "#332E28"
+      },
+      "stone-9": {
+        "$type": "color",
+        "$value": "#1F1B17"
+      },
+      "editor-paperWhite": {
+        "$type": "color",
+        "$value": "#FFFFFF"
+      },
+      "editor-paperWarm": {
+        "$type": "color",
+        "$value": "#FBF8F1"
+      },
+      "editor-dustCream": {
+        "$type": "color",
+        "$value": "#F3E8C3"
+      },
+      "editor-dustHover": {
+        "$type": "color",
+        "$value": "#EDE0C4"
+      },
+      "editor-dustPanel": {
+        "$type": "color",
+        "$value": "#E8E1CF"
+      },
+      "editor-dustPanelDeep": {
+        "$type": "color",
+        "$value": "#E0D9CC"
+      },
+      "editor-dustWell": {
+        "$type": "color",
+        "$value": "#DCD9EA"
+      },
+      "editor-dustHeader": {
+        "$type": "color",
+        "$value": "#D3D6E4"
+      },
+      "editor-canvasWellDark": {
+        "$type": "color",
+        "$value": "#0E0F1E"
+      },
+      "editor-emberBrown": {
+        "$type": "color",
+        "$value": "#1C1F36"
+      }
     }
   },
   "palette-editor": {
