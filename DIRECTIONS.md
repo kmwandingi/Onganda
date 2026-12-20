@@ -102,6 +102,9 @@ Ochre stays the action everywhere.
 | The workbench | stone | dusk violet | stone 50 |
 | The gathering | marula rose | dye plum | lilac dust |
 
+A page uses one palette: its ground, one lead colour, neutrals, and ochre for
+the action. Do not bring every dye in the system onto one page to show range.
+Range comes from the next page being different, not from one page holding all of it.
 A view carries three dyes at most. A fourth colour goes to stone.
 
 The design canvas also tests a cooler dye set with slate and indigo, which
@@ -119,6 +122,19 @@ A page holds at most four content sections, then a close.
 5. **Close.** One call to action or the footer. Never a fifth content section.
 
 Most pages need three. If a section only repeats the one above in other words, cut it.
+
+### Three at most
+
+No list runs past three items: bullets, starter questions, feature columns,
+rules, steps, states on a board. If there are more, pick the three that matter
+and cut the rest, or group them under three headings.
+
+### Marketing pages sell
+
+A marketing page says what is sold in one line, under about 44 characters, then
+one or two short sentences and one action. It carries no statistics, coverage
+counts or data findings: those belong in the product and in documents. Cut any
+sentence that explains the process or the language of the sources.
 
 ## Voice
 
