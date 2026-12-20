@@ -6,7 +6,7 @@ import React, { useState, useEffect, useRef, useMemo } from 'react';
 import { AUTOMATED, useMotionOK } from './onganda-motion';
 import { motion, useInView, useAnimation } from 'framer-motion';
 import { COLOR, PALETTE, PALETTES, activePalette, EDITOR_SURFACE, roles, accentFor, onColor, inkOn, statusFor, SYSTEM_COLOR, SystemName, ColorRoles, StatusName, SYSTEMS, FLOW_NODES, GUIDE_ANNOTATIONS, PIXEL_RULES, STATS, TIMELINE_PHASES, TERMINAL_BLOCKS, HEATMAP_CELLS, HEATMAP_LABELS_X, HEATMAP_LABELS_Y, SECTOR_APPS, CONNECTION_EDGES, DIAGRAM_NODES, DIAGRAM_NODE_TOOLTIPS, TICKER_ITEMS, DITHER_COLS, HERO_LINE_1_WORDS, HERO_LINE_2_WORDS, HERO_LINE_3_WORDS, HERO_DITHER_COLORS, ConnectionEdge, HeatCell, TimelinePhase, DiagramNode, NodeTooltipData, paperAlpha, inkAlpha, contrast } from './onganda-tokens';
-import { Px, PixelDot, systemIconForName, ICON_SIZE, PixelInputGroup, useIsDark, SectionHeader, WeaveOverlay, PixelCornerMarks, PixelTag, PixelArrowDown, PixelButton, PixelIconButton, PixelField, DensityProvider, IconOkaanda, PixelInput, PixelTextarea, PixelSelect, PixelCheckbox, PixelRadio, PixelToggle, StatCard, TerminalCard, SystemCard, FlowNodeCard, FlowNodeIcon, FieldAppCard, AnnotationPanel, PrincipleRow, OngandaFooter, OngandaLogoMark, IconSun, IconMoon, useDark, CodeSnippetBlock, CodeSnippetLine } from './onganda-primitives';
+import { Px, PixelDot, systemIconForName, ICON_SIZE, PixelInputGroup, useIsDark, SectionHeader, WeaveOverlay, PixelTopRule, PixelTag, PixelArrowDown, PixelButton, PixelIconButton, PixelField, DensityProvider, IconOkaanda, PixelInput, PixelTextarea, PixelSelect, PixelCheckbox, PixelRadio, PixelToggle, StatCard, TerminalCard, SystemCard, FlowNodeCard, FlowNodeIcon, FieldAppCard, AnnotationPanel, PrincipleRow, OngandaFooter, OngandaLogoMark, IconSun, IconMoon, useDark, CodeSnippetBlock, CodeSnippetLine } from './onganda-primitives';
 import { TYPE } from './onganda-type';
 import { ICON_REGISTRY, ICON_CATEGORIES, IconCategory, IconPlay, IconVideo, IconFile, IconFolder } from './onganda-icons';
 import { createPixelIcon, validatePixelIconDef, PixelIconDef, PixelRect } from './onganda-icon-factory';
@@ -1435,7 +1435,7 @@ export const SystemConnectionDiagram = ({
                   padding: '10px 12px',
                   boxShadow: `0 0 0 1px ${node.hex}22`
                 }}>
-                        <PixelCornerMarks hex={node.hex} size={6} />
+                        <PixelTopRule hex={node.hex} />
                         <div style={{
                     display: 'flex',
                     alignItems: 'center',
@@ -1845,7 +1845,7 @@ export const PixelFlowchart = () => {
             borderColor: rootNode.hex
           }}>
               <WeaveOverlay isDark opacity={0.055} />
-              <PixelCornerMarks hex={rootNode.hex} size={10} />
+              <PixelTopRule hex={rootNode.hex} />
               <div className="relative flex items-center gap-4">
                 <FlowNodeIcon id="root" hex={rootNode.hex} />
                 <div>
@@ -2810,7 +2810,7 @@ export const ProductPatterns = () => {
                 </PixelPanel>
               </DensityProvider>
               <p className="mt-4 text-xs leading-relaxed" style={{ color: c.textMuted }}>
-                The panel brings its own eyebrow, weave and corner marks, so a compact
+                The panel brings its own eyebrow, weave and top rule, so a compact
                 surface carries the language without the product re-deriving it.
               </p>
 
@@ -2833,7 +2833,7 @@ export const ProductPatterns = () => {
 
               {/* The second recipe. A card that stands for a thing with its own
                   colour takes a spine instead of
-                  corner marks — never both sets of marks at once. */}
+                  a top rule — never both sets of marks at once. */}
               <SubLabel isDark={isDark} spaced>Panel · spine recipe — for a card that carries an identity</SubLabel>
               <PixelPanel
                 isDark={isDark}
@@ -2920,7 +2920,7 @@ export const ProductPatterns = () => {
                 accent={accentFor(i)}
                 eyebrow={`accentFor(${i})`}
                 title={title}
-                note="One hue per peer, spent on the corner marks."
+                note="One hue per peer, spent on the top rule."
               />
             ))}
           </div>
@@ -3209,7 +3209,7 @@ export const ExpressiveRange = () => {
         isDark={isDark}
       />
 
-      {label('A · Even grid — flat cards, corner marks, the site default')}
+      {label('A · Even grid — flat cards, a top rule, the site default')}
       {/* PixelPeers gives each card the next accent and its ordinal. */}
       <PixelPeers isDark={isDark}>
         {EXPRESSIVE_ITEMS.map(it => (

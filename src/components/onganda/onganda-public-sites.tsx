@@ -24,7 +24,7 @@ import {
   OngandaFooter,
   OngandaLogoMark,
   PixelButton,
-  PixelCornerMarks,
+  PixelTopRule,
   PixelDot,
   PixelField,
   PixelIconTile,
@@ -414,7 +414,7 @@ const SignalBand = ({ expanded = false }: { expanded?: boolean }) => {
           style={{ background: COLOR.charBlack, color: COLOR.milletClay }}
         >
           <WeaveOverlay isDark opacity={0.055} />
-          <PixelCornerMarks hex={COLOR.ochreOrange} size={8} />
+          <PixelTopRule hex={COLOR.ochreOrange} />
           <div className="relative">
             <PixelTag hex={COLOR.ochreOrange} label="Why Onganda" isDark />
             <h2 className="mt-8 max-w-xl text-3xl font-semibold leading-tight md:text-5xl">
@@ -456,7 +456,7 @@ const SignalBand = ({ expanded = false }: { expanded?: boolean }) => {
                 className="relative flex flex-col justify-between border p-6"
                 style={{ background: COLOR.dustLight, borderColor: TONE.line }}
               >
-                <PixelCornerMarks hex={item.hex} size={7} />
+                <PixelTopRule hex={item.hex} />
                 <div>
                   <div className="mb-8 flex items-center justify-between">
                     <PixelTag hex={item.hex} label={String(index + 1).padStart(2, '0')} />
@@ -557,7 +557,7 @@ const CompoundArchitectureBand = () => {
           style={{ background: COLOR.charBlack, borderColor: activeSys.borderHex, color: COLOR.milletClay }}
         >
           <WeaveOverlay isDark opacity={TEXTURE.inverse} />
-          <PixelCornerMarks hex={activeSys.borderHex} size={8} />
+          <PixelTopRule hex={activeSys.borderHex} />
           <div className="relative">
             <div className="flex items-center justify-between gap-3">
               <span className="uppercase" style={{ fontSize: TYPE.eyebrow.size, fontWeight: TYPE.eyebrow.weight, letterSpacing: TYPE.eyebrow.tracking, color: dark.textMuted }}>

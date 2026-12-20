@@ -5,15 +5,31 @@ Format follows [Keep a Changelog](https://keepachangelog.com); versions follow s
 
 ## [Unreleased]
 
-### Added — dye and smoke
+### Added — dye and stone
 
-- **`DYE`**: six secondary hues per palette for identity, tags, page tints and
-  illustration, so pages can differ without new actions. In Onganda: lilac
-  dust, heather, marula rose, dye plum, dusk violet and wine. Label a fill
-  with `onColor()`; `check:contrast` holds every label to 4.5:1. Never an
-  action, a status or a chart series.
-- **`SMOKE`**: nine neutral greys per palette, lightest first.
-- Both are palette slots (`dye`, `smoke`) and appear in the token export.
+- **`DYE`**: six secondary hues per palette for identity, tags, page tints,
+  card fields and illustration, so pages can differ without new actions. In
+  Onganda: lilac dust, heather, marula rose, dye plum, dusk violet and wine.
+  Label a fill with `onColor()`; `check:contrast` holds every label to 4.5:1.
+  Never an action or a status.
+- **`STONE`**: nine warm greys per palette, lightest first, for structure.
+  `SMOKE` remains as a deprecated alias.
+- Both are palette slots (`dye`, `stone`) and appear in the token export.
+
+### Added — directions
+
+- **`DIRECTIONS.md`**: five directions, one per system (the ledger, the line,
+  the companion, the workbench, the gathering). A page keeps the grammar,
+  takes one direction from its job, and makes one move of its own. Covers the
+  four-section page budget, the voice rules and annotations.
+
+### Changed — tab labels and top rules
+
+- **`SectionHeader`**: the eyebrow is a tab label, a filled block of caps on a
+  hairline in the section's hue. The square dot is gone.
+- **`PixelTopRule`** replaces the four corner squares. Every card that had
+  corner marks now carries a solid top rule. `PixelCornerMarks` stays
+  exported, deprecated, and renders a `PixelTopRule`.
 
 ### Added — `PixelTabs` `fill`
 

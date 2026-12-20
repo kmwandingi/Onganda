@@ -25,7 +25,7 @@
 import React, { useState } from 'react';
 import { roles, statusFor, StatusName } from './onganda-tokens';
 import { TYPE } from './onganda-type';
-import { useIsDark, PixelCornerMarks, type MotionConflicting } from './onganda-primitives';
+import { useIsDark, PixelTopRule, type MotionConflicting } from './onganda-primitives';
 
 export type DocumentRegion = {
   id: string;
@@ -131,7 +131,7 @@ export const PixelDocumentViewer = ({
               }}
             />
             <span aria-hidden="true" className="absolute" style={{ inset: 12 }}>
-              {on && <PixelCornerMarks hex={hue} size={8} />}
+              {on && <PixelTopRule hex={hue} />}
             </span>
             {on && (
               <span

@@ -78,7 +78,7 @@ const SHOTS = [
    ['SystemCard', 'PixelLabCard', 'SectionHeader']],
   ['/', '#why', 'site-signal-band',
    'An inverse panel beside a grid of feature cards — the page rhythm to copy.',
-   ['PixelInversePanel', 'PixelPanel', 'PixelCornerMarks', 'PixelTag']],
+   ['PixelInversePanel', 'PixelPanel', 'PixelTopRule', 'PixelTag']],
   ['/', '#contact', 'site-contact',
    'The closing surface: the largest card on the page, not a thin footer.',
    ['PixelContactPanel', 'PixelField', 'PixelInput', 'PixelTextarea', 'PixelButton']],

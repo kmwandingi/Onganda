@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { LatLngExpression, Map as LeafletMap, Marker as LeafletMarker } from 'leaflet';
 import { COLOR } from './onganda-colors';
 import { IconMap } from './onganda-icons';
-import { PixelCornerMarks, PixelTag, useDark } from './onganda-primitives';
+import { PixelTopRule, PixelTag, useDark } from './onganda-primitives';
 import { inkAlpha, paperAlpha } from './onganda-roles';
 import { followPalette } from './onganda-colors';
 import { activePalette, PALETTES } from './onganda-palettes';
@@ -515,7 +515,7 @@ export const OngandaMap = ({
       }}
     >
       <style>{mapStyles()}</style>
-      <PixelCornerMarks hex={COLOR.ochreOrange} size={8} />
+      <PixelTopRule hex={COLOR.ochreOrange} />
 
       <header className="relative grid gap-5 p-6 md:grid-cols-[1fr_auto] md:items-end md:p-8">
         <div className="flex items-start gap-4">

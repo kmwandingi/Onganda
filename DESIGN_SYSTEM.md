@@ -384,23 +384,27 @@ Series are not held to 3:1 on the ground. In every palette some sit under it
 chart never relies on hue alone: every series is in the legend, and a value a
 reader needs is on the axis or in the tooltip.
 
-### Dye and smoke
+### Dye and stone
 
 ```ts
-import { DYE, SMOKE, onColor } from '@onganda/design-system';
+import { DYE, STONE, onColor } from '@onganda/design-system';
 ```
 
 The action pigments in Onganda (ochre, gold, rust, mopane) sit close together.
 `DYE` is six secondary hues that do not: lilac dust, heather, marula rose, dye
 plum, dusk violet and wine. Use them for what a page or item *is*: tags, page
-tints, section marks, illustration. Label a dye fill with `onColor(hex)`; every
-label clears 4.5:1. A dye is never an action, a status or a chart series, and
-one card carries one dye.
+tints, section labels, card fields, illustration. Label a dye fill with
+`onColor(hex)`; every label clears 4.5:1. A dye is never an action or a
+status, one card carries one dye, and one view carries three dyes at most.
 
-`SMOKE` is nine neutral greys, lightest first, for a page that should be quiet
-without the brand's warmth. Text on a grey follows `onColor()`.
+`STONE` is nine warm greys, lightest first, for structure: quiet panels,
+rules, chrome and "Other" in a chart. It replaces the neutral smoke greys,
+which looked dirty next to millet clay. Text on a stone follows `onColor()`.
+`SMOKE` is kept as a deprecated alias.
 
-Every palette ships its own six and nine in the `dye` and `smoke` slots.
+Every palette ships its own six and nine in the `dye` and `stone` slots.
+
+Which dye a page leads with comes from its direction: see `DIRECTIONS.md`.
 
 ### Palettes
 

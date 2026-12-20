@@ -40,7 +40,7 @@ const GATHER = (): Evidence => {
   // The basket-weave is applied as a background-image data URI by WeaveOverlay.
   const weave = all.filter(el => getComputedStyle(el).backgroundImage.includes('data:image/svg+xml')).length;
 
-  // Pixel marks: small hard-edged squares — PixelDot, corner marks, tags.
+  // Pixel marks: small hard-edged squares — PixelDot, tags.
   const pixelMarks = all.filter(el => {
     const r = el.getBoundingClientRect();
     return r.width > 0 && r.width <= 12 && r.height <= 12 && Math.abs(r.width - r.height) <= 2
@@ -167,7 +167,7 @@ const GATHER = (): Evidence => {
 // every run so drift toward the floor is visible rather than silent.
 const FLOOR: Record<keyof Evidence, number> = {
   weave: 1,              // at least one textured surface
-  pixelMarks: 3,         // dots, tags, corner marks
+  pixelMarks: 3,         // dots, tags
   ditherRules: 0,        // the retired dotted rule — never
   pixelSvgs: 3,          // system or interface icons
   sectionLabels: 2,      // the editorial label/headline rhythm

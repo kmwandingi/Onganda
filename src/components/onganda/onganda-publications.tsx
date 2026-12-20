@@ -8,7 +8,7 @@ import { AUTOMATED } from './onganda-motion';
 import { motion } from 'framer-motion';
 import { COLOR, inkOn, PUBLICATION_FORMATS, PublicationFormat, inkAlpha, paperAlpha } from './onganda-tokens';
 import { TEXTURE } from './onganda-type';
-import { Px, PixelDot, PixelTag, PixelCornerMarks, WeaveOverlay, SectionHeader, useDark } from './onganda-primitives';
+import { Px, PixelDot, PixelTag, PixelTopRule, WeaveOverlay, SectionHeader, useDark } from './onganda-primitives';
 
 // ─── Document mockup — pixel-art A4 page preview ──────────────────────────────
 const DocumentMockup = ({

@@ -15,7 +15,7 @@ import React, { Children, isValidElement, useContext, useEffect, useRef, useStat
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { roles, statusFor, StatusName, accentFor, inkAlpha } from './onganda-tokens';
-import { PixelButton, PixelDot, PixelIconTile, PixelTag, DitherBar, WeaveOverlay, PixelCornerMarks, Px, ICON_SIZE, useDensity, useIsDark, PeerContext, type MotionConflicting } from './onganda-primitives';
+import { PixelButton, PixelDot, PixelIconTile, PixelTag, DitherBar, WeaveOverlay, PixelTopRule, Px, ICON_SIZE, useDensity, useIsDark, PeerContext, type MotionConflicting } from './onganda-primitives';
 import { MOTION, useMotionOK } from './onganda-motion';
 import { IconUpload } from './onganda-icons';
 import { TYPE, SPACE_SCALE, TEXTURE, RULE, DISPLAY } from './onganda-type';
@@ -172,7 +172,7 @@ export const PixelDialog = ({
             className="relative w-full overflow-hidden"
             style={{ maxWidth: width, background: c.surface, border: `1px solid ${c.lineStrong}` }}
           >
-            <PixelCornerMarks hex={c.accentInk} size={10} />
+            <PixelTopRule hex={c.accentInk} />
             <div className="relative" style={{ padding: '28px 28px 0' }}>
               {eyebrow && (
                 <p className="mb-2 text-[10px] font-bold uppercase tracking-[0.18em]" style={{ color: c.textMuted }}>{eyebrow}</p>
@@ -570,7 +570,7 @@ export const PixelStepLine = ({
 // Every product that ingests media hand-rolled this, and every one reached for
 // a dashed border and a weave that switched on while dragging — the two
 // devices the system retired. The zone is a recessed well with a solid edge
-// and corner marks. Dragging over it turns the edge accent ink and lifts the
+// and a top rule. Dragging over it turns the edge accent ink and lifts the
 // ground to the surface: a state you can see without any texture.
 //
 // Usage:
@@ -629,7 +629,7 @@ export const PixelDropZone = ({
         ...rest.style
       }}
     >
-      <PixelCornerMarks hex={over ? c.accentInk : c.lineStrong} size={7} />
+      <PixelTopRule hex={over ? c.accentInk : c.lineStrong} />
       <div className="relative mx-auto flex max-w-sm flex-col items-center">
         {/* A pixel illustration by default. A drop zone that is only a label
             in a box is the plainest surface on a media product's main screen. */}
@@ -681,13 +681,13 @@ export const PixelEmptyState = ({
 } & React.HTMLAttributes<HTMLDivElement>) => {
   const isDark = useIsDark(isDarkProp);
   const c = roles(isDark);
-  // A solid edge with corner marks, not a dashed one. A dashed border reads
+  // A solid edge with a top rule, not a dashed one. A dashed border reads
   // as provisional, and an empty state is a real surface: it is what a
   // product shows first. The recessed well already says "nothing here yet",
-  // and PixelCornerMarks does the work the dashes were reaching for.
+  // and PixelTopRule does the work the dashes were reaching for.
   return (
     <div data-onganda-enter="" {...rest} className="relative overflow-hidden text-center" style={{ background: c.surfaceWell, border: `1px solid ${c.line}`, padding: '56px 32px', ...rest.style }}>
-      <PixelCornerMarks hex={c.accentInk} size={7} />
+      <PixelTopRule hex={c.accentInk} />
       <div className="relative mx-auto flex max-w-sm flex-col items-center">
         {icon && <div className="mb-5" aria-hidden="true">{icon}</div>}
         <p className="mt-5 text-base font-semibold" style={{ color: c.text }}>{title}</p>
@@ -973,19 +973,19 @@ export const PixelPeers = ({
 // black than the landing page (3% against 12%).
 //
 // This is the compact peer of SectionHeader + a card: eyebrow, title, dither
-// rule, weave and corner marks in one place, so a panel cannot be built
+// rule, weave and top rule in one place, so a panel cannot be built
 // without them.
 // ─── PixelPanel — the card, exactly as the public site builds it ─────────────
 // Usage: <PixelPanel eyebrow="Privacy" title="What appears in History">…</PixelPanel>
 //
 // This is a transcript of the feature card in the public site's "Why Onganda"
 // grid, which is the brand's general-purpose card: a light surface, a hairline
-// border, four pixel corner marks in the card's accent, a header row, an 18px
+// border, a top rule in the card's accent, a header row, an 18px
 // semibold title, and 14px body.
 //
 // Note what it does NOT do. The site never stacks its marks: the feature card
-// has corner marks and no spine; the system card has a 3px spine and no
-// corner marks. An earlier version
+// has a top rule and no spine; the system card has a 3px spine and no
+// top rule. An earlier version
 // of this component did all three at once, and cards built from it read as
 // busy and over-ruled next to the site they were supposed to match. Pass
 // `spine` to get the system-card recipe instead — you get one or the other,
@@ -1021,7 +1021,7 @@ export const PixelPanel = ({
   note?: React.ReactNode;
   /** the card's identifying colour; defaults to the accent ink */
   accent?: string;
-  /** the system-card recipe: a 3px left spine instead of corner marks. Use it when the card stands for a thing that
+  /** the system-card recipe: a 3px left spine instead of a top rule. Use it when the card stands for a thing that
    *  has its own colour — a system, a feature area — not for chrome. */
   spine?: boolean;
   /** a closing hairline at the card's foot, in the accent. Off by default,
@@ -1136,7 +1136,7 @@ export const PixelPanel = ({
     >
       {/* onganda-allow: texture-as-state — the caller's `texture` prop, not a UI state */}
       {weave > 0 && <WeaveOverlay isDark={isDark} opacity={weave} />}
-      {!spine && !quiet && <PixelCornerMarks hex={hue} size={7} />}
+      {!spine && !quiet && <PixelTopRule hex={hue} />}
       <div className="relative flex-1" style={{ padding: pad }}>
         {/* With an icon, the card opens like a system card: the tile on the
             left, the ordinal on the right. Without one, the ordinal shares the

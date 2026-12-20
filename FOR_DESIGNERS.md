@@ -114,7 +114,7 @@ Every one of these is a measured fact, not an opinion. The ratios are in
    other hues uses another shipped palette (`coast`, `etosha`).
 
 6. **Nothing is rounded and nothing is blurred.** `geometry/radius` is `0px`.
-   Corner decoration is the stepped `PixelCornerMarks` mark. Depth, when a
+   A card's identity sits on a solid top rule, `PixelTopRule`; corner marks are retired. Depth, when a
    design wants it, is a hard pixel shadow with zero blur — `shadow-step`
    (4px), `shadow-plate` (8px), `shadow-band` (a sticky bar's foot) — the way
    pixel art draws depth. A soft, blurred shadow is never on-system.
@@ -188,7 +188,7 @@ diagrams, heatmaps, charts, icons, maps and authoring surfaces. Take what fits.
 |---|---|
 | **Controls** | Button (4 intents), text input, textarea, select, field wrapper with label/hint/error, checkbox, radio, toggle |
 | **Patterns** | Dialog, table, notice (4 statuses), empty state, loading skeleton, tabs, progress bar, panel, choice list, action row |
-| **Marks** | Pixel dot, pixel tag, stepped corner marks, basket-weave overlay, arrow connector |
+| **Marks** | Pixel dot, pixel tag, a top rule, basket-weave overlay, arrow connector |
 | **Icons** | 95 interface icons plus 5 system icons, all `<rect>` on a 12 or 24 grid |
 | **Sections** | Hero, nav, systems grid, connection diagram, heatmap, roadmap, field applications, flowchart, research signals, footer |
 | **Data** | 15+ chart types on the fixed series order; Leaflet maps with pixel markers |

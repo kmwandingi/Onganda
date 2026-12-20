@@ -81,9 +81,9 @@ export interface Palette {
    *  apart from the action pigments; each carries the onColor() label at
    *  4.5:1. Never an action or a status */
   dye: readonly [string, string, string, string, string, string];
-  /** nine neutral greys, lightest first, to quiet a page without the brand's
-   *  warmth; text on them follows onColor() */
-  smoke: readonly [string, string, string, string, string, string, string, string, string];
+  /** nine warm stone greys, lightest first, for structure: rules, panels,
+   *  quiet cards and "Other" in charts; text on them follows onColor() */
+  stone: readonly [string, string, string, string, string, string, string, string, string];
   /** the document and slide editors' paper and panel grounds, lightest
    *  first; the last two are dark (text roles 4.5:1 on each, in the mode
    *  that reads on it) */
@@ -120,7 +120,7 @@ export const PALETTES = {
     peersDark: ['#D9791F', '#DFAE2B', '#8F6840', '#8F3E21', '#6F4A6E'],
     chart: ['#D9791F', '#8F3E21', '#DFAE2B', '#6A4B2E', '#6F4A6E', '#C84A1B'],
     dye: ['#CFB3C8', '#B57FA0', '#9E3F62', '#6F4A6E', '#66568A', '#7A2E3F'],
-    smoke: ['#F2F0ED', '#DEDAD5', '#C3BEB8', '#A39E98', '#8C8781', '#5F5B57', '#45423F', '#2C2A28', '#1B1A19'],
+    stone: ['#F1EDE4', '#E0D9CC', '#C9C0B0', '#ADA493', '#8F8676', '#6B6357', '#4C463E', '#332E28', '#1F1B17'],
     editor: {
       paperWhite: '#FFFFFF', paperWarm: '#FDFAF2', dustCream: '#F0E8D4', dustHover: '#EDE0C4', dustPanel: '#E0D8C6',
       dustPanelDeep: '#DDD6C3', dustWell: '#D8D1BF', dustHeader: '#D5CEBB', canvasWellDark: '#0E0C0A', emberBrown: '#2A2420'
@@ -158,7 +158,7 @@ export const PALETTES = {
     peersDark: ['#0bd8b6', '#b1a9ff', '#ffca16', '#4ccce6', '#e796f3'],
     chart: ['#009E73', '#0072B2', '#E69F00', '#D55E00', '#CC79A7', '#56B4E9'],
     dye: ['#e5c3ec', '#d19dff', '#ab4aba', '#8e4ec6', '#cb1d63', '#5b5bd6'],
-    smoke: ['#fcfcfd', '#f0f0f3', '#e0e1e6', '#cdced6', '#b9bbc6', '#8b8d98', '#60646c', '#2e3135', '#1c2024'],
+    stone: ['#fcfcfd', '#f0f0f3', '#e0e1e6', '#cdced6', '#b9bbc6', '#8b8d98', '#60646c', '#2e3135', '#1c2024'],
     editor: {
       paperWhite: '#ffffff', paperWarm: '#fcfcfd', dustCream: '#f0f0f3', dustHover: '#e8e8ec', dustPanel: '#e0e1e6',
       dustPanelDeep: '#dddde3', dustWell: '#d9d9e0', dustHeader: '#d7d8de', canvasWellDark: '#0b0b0d', emberBrown: '#272a2d'
@@ -197,7 +197,7 @@ export const PALETTES = {
     peersDark: ['#71d083', '#70b8ff', '#ffca16', '#ff977d', '#baa7ff'],
     chart: ['#0072B2', '#009E73', '#E69F00', '#CC79A7', '#D55E00', '#56B4E9'],
     dye: ['#f3c5d8', '#e796a8', '#ab4aba', '#6e56cf', '#c2298a', '#a35829'],
-    smoke: ['#fdfdfc', '#f1f0ef', '#e2e1de', '#cfceca', '#bcbbb5', '#8d8d86', '#63635e', '#3b3a37', '#21201c'],
+    stone: ['#fdfdfc', '#f1f0ef', '#e2e1de', '#cfceca', '#bcbbb5', '#8d8d86', '#63635e', '#3b3a37', '#21201c'],
     editor: {
       paperWhite: '#ffffff', paperWarm: '#fdfdfc', dustCream: '#f9f9f8', dustHover: '#f1f0ef', dustPanel: '#e9e8e6',
       dustPanelDeep: '#e2e1de', dustWell: '#dddcd9', dustHeader: '#dad9d6', canvasWellDark: '#0b0b0a', emberBrown: '#2a2a28'
@@ -235,7 +235,7 @@ export const PALETTES = {
     peersDark: ['#8C9BE0', '#D7A43B', '#C48BB8', '#7FB0E0', '#D49A74'],
     chart: ['#2F3A78', '#D7A43B', '#7A3E6B', '#3A6EA5', '#98640F', '#C23B22'],
     dye: ['#E3C6DA', '#C48BB8', '#9E3F62', '#7A3E6B', '#5B4A8A', '#8A4B2D'],
-    smoke: ['#F6F5F2', '#E6E4E0', '#CFCDC8', '#B3B1AD', '#96948F', '#6B6A68', '#4A4A4F', '#2C2D3A', '#191B2A'],
+    stone: ['#F6F5F2', '#E6E4E0', '#CFCDC8', '#B3B1AD', '#96948F', '#6B6A68', '#4A4A4F', '#2C2D3A', '#191B2A'],
     editor: {
       paperWhite: '#FFFFFF', paperWarm: '#FBF8F0', dustCream: '#F1EBDC', dustHover: '#ECE4D0', dustPanel: '#E6DECB',
       dustPanelDeep: '#E2DAC6', dustWell: '#DDD5C1', dustHeader: '#D9D1BD', canvasWellDark: '#0B0C18', emberBrown: '#1F2136'
@@ -273,7 +273,7 @@ export const PALETTES = {
     peersDark: ['#D79AB6', '#9DB9DD', '#E6CC85', '#C6A6DA', '#E0A48C'],
     chart: ['#6B2346', '#4F7BA8', '#C9A43E', '#7A4A8C', '#B0603F', '#C8372D'],
     dye: ['#E6CFE0', '#D79AB6', '#9C4766', '#7A4A8C', '#5F6B7A', '#8E4A36'],
-    smoke: ['#F7F6F3', '#E8E6E2', '#D2D0CB', '#B6B4B0', '#9A9894', '#6E6C6A', '#4C4A50', '#2D2A33', '#1B1820'],
+    stone: ['#F7F6F3', '#E8E6E2', '#D2D0CB', '#B6B4B0', '#9A9894', '#6E6C6A', '#4C4A50', '#2D2A33', '#1B1820'],
     editor: {
       paperWhite: '#FFFFFF', paperWarm: '#FAF9F6', dustCream: '#EFEDE8', dustHover: '#E9E7E1', dustPanel: '#E3E1DB',
       dustPanelDeep: '#DEDCD5', dustWell: '#DAD8D1', dustHeader: '#D6D4CC', canvasWellDark: '#0B0A0E', emberBrown: '#221E27'

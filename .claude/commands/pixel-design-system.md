@@ -285,6 +285,12 @@ It was never a missing component. It was decoration spread evenly:
 
 ## Creative latitude: what is fixed, what is yours
 
+Before you choose any dial, pick a **direction** from the page's job in
+`DIRECTIONS.md`: the ledger, the line, the companion, the workbench or the
+gathering. It sets the ground and dye pair, the hero form, the card family,
+motion, scroll and voice. Then make one move of your own and name it in the
+handoff. A page holds four content sections at most, then a close.
+
 The system fixes the material, not the composition. Two pages built from it
 should be recognisably Onganda and should not look alike. When every page
 reaches for the same safe layout, the brand reads as a template.
@@ -578,7 +584,7 @@ In framer-motion, spread the `MOTION` presets instead of writing timings:
 - **Density changes spacing, never type.** A popup or side panel wraps in
   `<DensityProvider value="compact">`; the labels stay the same size.
 - **Sharp geometry.** No rounded corners, never a blurred shadow. Depth is a
-  hairline, a spine, stepped corner marks, the weave on grounds — and, as a
+  hairline, a spine, a top rule, the weave on grounds — and, as a
   creative dial, a hard pixel shadow (`depth`, `lift`, `--onganda-shadow-*`).
 - **Display type scales with `clamp()`** (`DISPLAY.hero`, `DISPLAY.heroPublic`),
   never with viewport width alone. Check the real line breaks at 360, 768 and
@@ -589,7 +595,7 @@ In framer-motion, spread the `MOTION` presets instead of writing timings:
 ## Pixel by default, type by default
 
 Pixels are for symbol: icons on an integer grid (`Icon*`, `createPixelIcon`),
-system icons, corner marks, tags, dots, the hero's pixel columns. Diagrams use
+system icons, tags, dots, the hero's pixel columns. Diagrams use
 step-lines — horizontal then vertical, 90° turns — and blocky nodes, never
 curves. Everything you read is clean type. Lines and fills are solid: no
 dotted or dashed rules.
@@ -624,7 +630,7 @@ product screen" above. No ticker, no inverse hero, no textured cards.
 
 - **Editorial rhythm** — `SectionHeader`'s uppercase label above a headline, on every major section.
 - **Texture** — the weave on the page ground or an inverse panel, at a `TEXTURE` step. Never on cards.
-- **Pixel marks** — `PixelDot`, `PixelTag`, or `PixelCornerMarks` as punctuation.
+- **Pixel marks** — `PixelDot`, `PixelTag`, or a `PixelTopRule` as punctuation.
 - **No dotted rules.** The dither rule is retired; a divider is a solid hairline, and most blocks need none.
 - **Pixel iconography** — `Icon*`, `systemIconForName`, or `createPixelIcon`.
 - **An inverse band** — the black-card language, with `isDark` passed to its controls (editorial pages).

@@ -17,7 +17,7 @@ test('PixelDocumentViewer regions are buttons Tab can reach', async ({ page }) =
   const viewer = page.locator('[data-onganda-viewer]');
   const regions = viewer.locator('[data-region-id]');
   await expect(regions).toHaveCount(3);
-  // Focusing a region activates it: aria-pressed and the corner marks appear.
+  // Focusing a region activates it: aria-pressed and the top rule appears.
   await regions.nth(1).focus();
   await expect(regions.nth(1)).toHaveAttribute('aria-pressed', 'true');
   // The finding beside the viewer lights the same region back.

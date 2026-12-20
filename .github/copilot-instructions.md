@@ -28,7 +28,7 @@ Before you make any changes to UI, styling, components, or layout, you MUST:
 11. **One primary action per view.** `primary` is the main action, `accent` is an action inside a card that already carries the page's primary, `ghost` is the quiet alternative, `danger` destroys something.
 12. **A control on an inverse surface takes the dark role set.** The footer, ticker, and black lab card are locally dark — pass `isDark`, or the control's hover resolves against the wrong background and it can vanish into the card.
 13. **A control not on `/showcase` does not exist.** Adding one means: build it on `roles()`, give it every state, add it to the Control Standards section, verify it in both modes with that section's switch, specify it in `DESIGN_SYSTEM.md` §5, and assert its colours in `tests/browser/control-standards.spec.ts`.
-14. **No rounded corners anywhere.** `borderRadius: 0` on every control and brand surface. Use `PixelCornerMarks` for corner decoration. No blurred shadow either; depth is a hard pixel shadow (`depth`, `lift`, `--onganda-shadow-*`).
+14. **No rounded corners anywhere.** `borderRadius: 0` on every control and brand surface. An edge accent is `PixelTopRule`, a solid rule along the top; the four-square corner marks are retired. No blurred shadow either; depth is a hard pixel shadow (`depth`, `lift`, `--onganda-shadow-*`).
 
 ### Language
 15. **Respect the Pixel vs. Type dichotomy**: icons, diagrams, and brand elements are pixelated (stepped corners, pixel marks, basket-weave). Lines and fills are solid: the dotted dither rule is retired. Typography and reading interfaces are clean sans-serif (Inter/Arial).

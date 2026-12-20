@@ -166,7 +166,7 @@ const tokens = {
     'selectPalette() builds them from another. Each slot has one job — see Palette in onganda-palettes.ts.',
     Object.fromEntries(Object.entries(PALETTES).map(([name, pal]) => [name, Object.fromEntries([
       ...Object.entries(pal).filter(([, v]) => typeof v === 'string' && v.startsWith('#')).map(([slot, v]) => [slot, color(v, undefined)]),
-      ...['peers', 'peersDark', 'chart', 'dye', 'smoke'].flatMap(list => pal[list].map((v, i) => [`${list}-${i + 1}`, color(v, undefined)])),
+      ...['peers', 'peersDark', 'chart', 'dye', 'stone'].flatMap(list => pal[list].map((v, i) => [`${list}-${i + 1}`, color(v, undefined)])),
       ...Object.entries(pal.editor).map(([tone, v]) => [`editor-${tone}`, color(v, undefined)])
     ])]))
   ),
@@ -209,9 +209,9 @@ const tokens = {
     Object.fromEntries(P.dye.map((v, i) => [`dye-${i + 1}`, color(v)]))
   ),
 
-  smoke: g(
-    'Nine neutral greys, lightest first, to quiet a page without the brand\'s warmth.',
-    Object.fromEntries(P.smoke.map((v, i) => [`smoke-${i + 1}`, color(v)]))
+  stone: g(
+    'Nine warm stone greys, lightest first, for structure: rules, quiet panels and "Other" in charts.',
+    Object.fromEntries(P.stone.map((v, i) => [`stone-${i + 1}`, color(v)]))
   ),
 
   typography: {
@@ -259,7 +259,7 @@ const tokens = {
   geometry: g(
     'Sharp by definition.',
     {
-      radius: dim(0, 'ZERO, EVERYWHERE. Corner decoration is the PixelCornerMarks component, never a radius.'),
+      radius: dim(0, 'ZERO, EVERYWHERE. Edge identity is the PixelTopRule component, never a radius.'),
       'border-hairline': dim(1, 'The standard border.'),
       'border-rule': dim(3, 'The emphasised left rule on inverse cards and notices.'),
       shadow: { $type: 'shadow', $value: 'none', $description: 'No blurred shadow. Depth is the hard pixel shadows in the role set: shadowStep, shadowPlate, shadowBand.' }

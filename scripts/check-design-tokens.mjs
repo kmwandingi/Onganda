@@ -193,7 +193,7 @@ const RULES = [
   },
   {
     id: 'hand-rolled-card',
-    why: 'A card built by hand. `background: surface` plus a `line` border plus padding IS PixelPanel — use it, and get the weave, the corner marks and the eyebrow rhythm with it. Nine of these in Control Standards and Product Patterns are why those two sections read as a different product from the rest of the page.',
+    why: 'A card built by hand. `background: surface` plus a `line` border plus padding IS PixelPanel — use it, and get the weave, the top rule and the eyebrow rhythm with it. Nine of these in Control Standards and Product Patterns are why those two sections read as a different product from the rest of the page.',
     // The components that legitimately define the card language are exempt.
     files: /\.tsx$/,
     exclude: /onganda-patterns\.tsx$|onganda-primitives\.tsx$|onganda-site\.tsx$/,
@@ -303,7 +303,7 @@ const RULES = [
   },
   {
     id: 'rounded-geometry',
-    why: 'Rounded corner on a brand surface. Onganda geometry is sharp — use PixelCornerMarks.',
+    why: 'Rounded corner on a brand surface. Onganda geometry is sharp — use PixelTopRule for an edge accent.',
     // Bare `rounded` only counts inside a class attribute; elsewhere it is prose.
     // `\s*` backtracks, so a lookahead cannot reject `radius: 0`. Read the
     // value and compare it instead.

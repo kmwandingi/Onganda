@@ -36,7 +36,7 @@ an editorial device (ticker, stat band) on a working screen.
 | [`publications.png`](./publications.png) | Document and publication cards. | `Publications` |
 | [`brand-principles.png`](./brand-principles.png) | The principles a surface is judged against. | `PrincipleRow`, `SectionHeader` |
 | [`site-systems-grid.png`](./site-systems-grid.png) | The reference implementation of a card grid. This is the bar. | `SystemCard`, `PixelLabCard`, `SectionHeader` |
-| [`site-signal-band.png`](./site-signal-band.png) | An inverse panel beside a grid of feature cards — the page rhythm to copy. | `PixelInversePanel`, `PixelPanel`, `PixelCornerMarks`, `PixelTag` |
+| [`site-signal-band.png`](./site-signal-band.png) | An inverse panel beside a grid of feature cards — the page rhythm to copy. | `PixelInversePanel`, `PixelPanel`, `PixelTopRule`, `PixelTag` |
 | [`site-contact.png`](./site-contact.png) | The closing surface: the largest card on the page, not a thin footer. | `PixelContactPanel`, `PixelField`, `PixelInput`, `PixelTextarea`, `PixelButton` |
 | [`site-focus-rows.png`](./site-focus-rows.png) | A list that reads as a sequence. Each row owns a hue. | `PixelEditorialSection`, `PixelFocusRow` |
 

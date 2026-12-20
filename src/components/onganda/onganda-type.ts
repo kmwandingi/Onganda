@@ -127,7 +127,7 @@ export const SPACE_SCALE = {
 // Stated as a token so it appears in the export and in Figma, where a designer
 // would otherwise reach for a default corner radius without thinking.
 export const GEOMETRY = {
-  /** Zero. Everywhere. Corner decoration is PixelCornerMarks, not a radius. */
+  /** Zero. Everywhere. Edge identity is PixelTopRule, not a radius. */
   radius: 0,
   /** The only border widths the system uses. */
   borderWidths: [1, 3] as const,
@@ -163,7 +163,7 @@ export const TEXTURE = {
 // The dotted dither rule is retired: a divider is a 1px solid hairline, and
 // most blocks need none. `segments` and `height` are kept so existing imports
 // compile; `DitherBar` ignores them. The opacities still pick the weight of a
-// hairline for each job. A control's boundary is solid too — `PixelCornerMarks`
+// hairline for each job. A control's boundary is solid too — `PixelTopRule`
 // does the work a dashed edge was reaching for.
 export const RULE = {
   /** a quiet divider inside a dense surface, where a full-weight rule would

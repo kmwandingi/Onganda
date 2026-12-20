@@ -14,7 +14,7 @@ const block = (src, start, file) => {
   return src.slice(at);
 };
 
-/** Every shipped palette: { name: { slot: hex, peers: [], peersDark: [], chart: [], dye: [], smoke: [], editor: { tone: hex } } }. */
+/** Every shipped palette: { name: { slot: hex, peers: [], peersDark: [], chart: [], dye: [], stone: [], editor: { tone: hex } } }. */
 export const readPalettes = palettesSrc => {
   const body = block(palettesSrc, 'export const PALETTES = {', 'onganda-palettes.ts');
   const end = body.indexOf('} as const satisfies');
@@ -25,7 +25,7 @@ export const readPalettes = palettesSrc => {
     const p = {};
     for (const s of text.matchAll(/^ {4}(\w+):\s*'(#[0-9A-Fa-f]{6})'/gm)) p[s[1]] = s[2];
     for (const s of text.matchAll(/^ {4}(label|description|rules):\s*'((?:[^'\\]|\\.)*)'/gm)) p[s[1]] = s[2].replace(/\\'/g, "'");
-    for (const s of text.matchAll(/^ {4}(peers|peersDark|chart|dye|smoke):\s*\[([^\]]*)\]/gm)) {
+    for (const s of text.matchAll(/^ {4}(peers|peersDark|chart|dye|stone):\s*\[([^\]]*)\]/gm)) {
       p[s[1]] = [...s[2].matchAll(/'(#[0-9A-Fa-f]{6})'/g)].map(h => h[1]);
     }
     const editor = text.match(/^ {4}editor:\s*\{([^}]*)\}/m);

@@ -22,7 +22,7 @@ import {
   StatCard,
   PixelDot,
   PixelTag,
-  PixelCornerMarks,
+  PixelTopRule,
   WeaveOverlay,
   SectionHeader,
   useIsDark
@@ -295,7 +295,7 @@ export const PixelLabCard = ({
 //          icon={<IconMail/>} aside={<p>…</p>}>{fields}</PixelContactPanel>
 //
 // The site's last surface, and deliberately the largest: a wide card with
-// corner marks, a heading column and a form column. A page that ends in a
+// a top rule, a heading column and a form column. A page that ends in a
 // thin footer link instead of this reads as unfinished.
 // Renders its own full-width <section> and max-w-7xl container, like
 // PixelEditorialSection. Place it straight in the page; wrapping it in another
@@ -332,7 +332,7 @@ export const PixelContactPanel = ({
           className="relative overflow-hidden border p-8 md:p-12"
           style={{ background: c.surface, borderColor: c.line }}
         >
-          <PixelCornerMarks hex={rule} size={10} />
+          <PixelTopRule hex={rule} />
           <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr]">
             <div>
               <div className="mb-5 flex items-center gap-3">

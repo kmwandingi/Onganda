@@ -148,7 +148,7 @@ function RequestAccess() {
       <SectionHeader level={1} label="Access" headline="Request a pilot." accent={accentFor(0)}
         actions={<PixelButton>Send request</PixelButton>} />
 
-      {/* A card is a PixelPanel: flat, hairline, corner marks, its icon in a
+      {/* A card is a PixelPanel: flat, hairline, a top rule, its icon in a
           tile — and it enters as it comes into view. */}
       <PixelPanel accent={accentFor(0)} tag="01" icon={<IconMail size={ICON_SIZE.feature} color={accentFor(0)} />}
         eyebrow="Pilot programme" title="Tell us what you would build"
@@ -211,7 +211,7 @@ Three habits carry almost everything:
 | A chart series | `CHART_SERIES[i]` | your own order |
 | Any entrance, hover, or tap | a `MOTION` preset | hand-written transitions |
 | An icon | an existing `Icon*`, or `createPixelIcon` | an icon library |
-| A corner accent | `<PixelCornerMarks>` | `border-radius` |
+| An edge accent | `<PixelTopRule>` | `border-radius`, corner squares |
 | A modal or confirm | `<PixelDialog>` | a modal library |
 | A data list | `<PixelTable>` | a bare `<table>` |
 | An inline alert | `<PixelNotice status=…>` | coloured text |

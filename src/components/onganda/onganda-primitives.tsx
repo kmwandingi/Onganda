@@ -343,22 +343,25 @@ export const SectionHeader = ({
   const Heading = level === 1 ? 'h1' : 'h2';
   return (
     <div data-onganda-enter="" {...rest} className={`border-b pb-6 mb-12 ${className}`} style={{ borderColor: c.line, ...rest.style }}>
-      <div className="mb-3 flex items-center gap-3">
-        <PixelDot color={hue} size={7} />
-        {/* The eyebrow is a label, not a heading. It was an <h2> while the
-            headline below it was a <p>, which put the section's largest text
-            outside the display-face rule and the smallest text inside it —
-            and gave the section two competing headings in the outline. */}
+      {/* The tab label: a filled block of caps sitting on a hairline in the
+          section's hue. It replaced the square-dot eyebrow. The block's text
+          takes onColor(), so every accent keeps its label at 4.5:1. The label
+          is not a heading: the headline below is the section's one heading. */}
+      <div data-onganda-tab-label="" className="mb-3 flex items-center" style={{ minWidth: 0 }}>
         <p className="uppercase" style={{
+          flex: 'none',
+          background: hue,
+          color: onColor(hue),
           fontSize: TYPE.eyebrow.size,
           fontWeight: TYPE.eyebrow.weight,
           letterSpacing: TYPE.eyebrow.tracking,
-          lineHeight: TYPE.eyebrow.lineHeight,
-          color: c.textMuted,
+          lineHeight: 1,
+          padding: '0.6em 0.95em',
           margin: 0
         }}>
           {label}
         </p>
+        <span aria-hidden="true" style={{ flex: 1, height: 1, background: hue }} />
       </div>
       <div className="flex flex-wrap items-end justify-between gap-4">
         <Heading className="max-w-4xl" style={{
@@ -398,38 +401,23 @@ export const WeaveOverlay = ({
   }} />;
 };
 
-// ─── PixelCornerMarks — four pixel corner accents on a box ───────────────────
-// Usage: <PixelCornerMarks hex="#D9791F" />  (wrap a relative-positioned parent)
-export const PixelCornerMarks = ({
+// ─── PixelTopRule — a solid rule along the top edge of a box ─────────────────
+// Usage: <PixelTopRule hex={accent} />  (wrap a relative-positioned parent)
+// Carries a card's identity or selection. Replaces the retired corner marks:
+// four squares on every card made every card look the same.
+export const PixelTopRule = ({
   hex,
-  size = 10
+  size = 3
 }: {
   hex: string;
   size?: number;
-}) => <>
-    <div aria-hidden="true" className="absolute top-0 left-0" style={{
-    width: size,
-    height: size,
-    background: hex
-  }} />
-    <div aria-hidden="true" className="absolute top-0 right-0" style={{
-    width: size,
-    height: size,
-    background: hex
-  }} />
-    <div aria-hidden="true" className="absolute bottom-0 left-0" style={{
-    width: size,
-    height: size,
-    background: hex,
-    opacity: 0.5
-  }} />
-    <div aria-hidden="true" className="absolute bottom-0 right-0" style={{
-    width: size,
-    height: size,
-    background: hex,
-    opacity: 0.5
-  }} />
-  </>;
+}) => <div aria-hidden="true" data-onganda-top-rule className="absolute top-0 left-0 right-0 pointer-events-none" style={{
+  height: size,
+  background: hex
+}} />;
+
+/** @deprecated Corner marks are retired. Renders `PixelTopRule`; use that. */
+export const PixelCornerMarks = ({ hex }: { hex: string; size?: number }) => <PixelTopRule hex={hex} />;
 
 // ─── Canonical system icons ───────────────────────────────────────────────────
 export const IconOkaanda = ({
