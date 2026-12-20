@@ -145,6 +145,15 @@ Data on a marketing page stays high level: a shaded map or a single view of
 coverage, with no internal numbers, findings or commentary. Its job is to make
 the reader want to ask for the detail.
 
+### Chat answers
+
+An assistant answers as fully as the record allows. Give the steps, the
+comparison or the chart instead of telling the reader where to look, and say
+plainly what is missing or held for review. Use the system's components inside
+the answer: steps, tables, before-and-after blocks, small annotated charts and
+source cards. A chat panel should not end in empty space; follow-up questions
+and the sources fill it.
+
 ### Marketing pages sell
 
 A marketing page says what is sold in one line, under about 44 characters, then
