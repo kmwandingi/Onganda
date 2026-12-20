@@ -141,6 +141,10 @@ with what supports it, instead of floating alone in a full-height band.
 A marketing site can run to two or three pages: the landing page sells, and the
 others carry detail such as coverage or data.
 
+Data on a marketing page stays high level: a shaded map or a single view of
+coverage, with no internal numbers, findings or commentary. Its job is to make
+the reader want to ask for the detail.
+
 ### Marketing pages sell
 
 A marketing page says what is sold in one line, under about 44 characters, then
